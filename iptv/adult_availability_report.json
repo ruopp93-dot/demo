@@ -1,0 +1,237 @@
+{
+  "checked_at_utc": "2026-12-02T20:04:45.689525+00:00",
+  "previous_18plus": 39,
+  "candidates": 35,
+  "added": 9,
+  "excluded_unavailable": 26,
+  "total_18plus": 48,
+  "source_stats": {
+    "zwrt": {
+      "candidates": 0
+    },
+    "TCatCloud": {
+      "candidates": 0
+    },
+    "Loganettv": {
+      "candidates": 13
+    },
+    "Frankjin": {
+      "candidates": 17
+    },
+    "AtsushiVOD": {
+      "candidates": 5
+    }
+  },
+  "checks": [
+    {
+      "name": " Adult IPTV Big Tits",
+      "source": "Loganettv",
+      "ok": true,
+      "reason": "HLS manifest"
+    },
+    {
+      "name": " Adult IPTV Cuckold",
+      "source": "Loganettv",
+      "ok": true,
+      "reason": "HLS manifest"
+    },
+    {
+      "name": " Adult IPTV Hardcore",
+      "source": "Loganettv",
+      "ok": true,
+      "reason": "HLS manifest"
+    },
+    {
+      "name": " Barely Legal",
+      "source": "Loganettv",
+      "ok": true,
+      "reason": "HLS manifest"
+    },
+    {
+      "name": " Blue Hustler",
+      "source": "Loganettv",
+      "ok": true,
+      "reason": "HLS manifest"
+    },
+    {
+      "name": " Brazzers TV Europe",
+      "source": "Loganettv",
+      "ok": true,
+      "reason": "HLS manifest"
+    },
+    {
+      "name": " Brazzers TV Europe HD",
+      "source": "Loganettv",
+      "ok": true,
+      "reason": "HLS manifest"
+    },
+    {
+      "name": " Erox",
+      "source": "Loganettv",
+      "ok": false,
+      "reason": "No recognized video/HLS response: application/octet-stream"
+    },
+    {
+      "name": " Porn Classic",
+      "source": "Loganettv",
+      "ok": true,
+      "reason": "HLS manifest"
+    },
+    {
+      "name": " Hustler TV",
+      "source": "Loganettv",
+      "ok": false,
+      "reason": "URLError: <urlopen error timed out>"
+    },
+    {
+      "name": " Private",
+      "source": "Loganettv",
+      "ok": false,
+      "reason": "URLError: <urlopen error timed out>"
+    },
+    {
+      "name": " Playboy TV",
+      "source": "Loganettv",
+      "ok": false,
+      "reason": "No recognized video/HLS response: application/octet-stream"
+    },
+    {
+      "name": " PassionXXX",
+      "source": "Loganettv",
+      "ok": false,
+      "reason": "No recognized video/HLS response: application/octet-stream"
+    },
+    {
+      "name": "Desire",
+      "source": "Frankjin",
+      "ok": false,
+      "reason": "TimeoutError: timed out"
+    },
+    {
+      "name": "Brazzers",
+      "source": "Frankjin",
+      "ok": false,
+      "reason": "TimeoutError: timed out"
+    },
+    {
+      "name": "Dorcel",
+      "source": "Frankjin",
+      "ok": false,
+      "reason": "TimeoutError: timed out"
+    },
+    {
+      "name": "Eroxxx",
+      "source": "Frankjin",
+      "ok": false,
+      "reason": "TimeoutError: timed out"
+    },
+    {
+      "name": "Extasy",
+      "source": "Frankjin",
+      "ok": false,
+      "reason": "TimeoutError: timed out"
+    },
+    {
+      "name": "Erox HD",
+      "source": "Frankjin",
+      "ok": false,
+      "reason": "TimeoutError: timed out"
+    },
+    {
+      "name": "Leo HD",
+      "source": "Frankjin",
+      "ok": false,
+      "reason": "TimeoutError: timed out"
+    },
+    {
+      "name": "Reality Kings HD",
+      "source": "Frankjin",
+      "ok": false,
+      "reason": "TimeoutError: timed out"
+    },
+    {
+      "name": "香蕉2",
+      "source": "Frankjin",
+      "ok": false,
+      "reason": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+    },
+    {
+      "name": "精艳台",
+      "source": "Frankjin",
+      "ok": false,
+      "reason": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+    },
+    {
+      "name": "潘朵拉",
+      "source": "Frankjin",
+      "ok": false,
+      "reason": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+    },
+    {
+      "name": "松視1台",
+      "source": "Frankjin",
+      "ok": false,
+      "reason": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+    },
+    {
+      "name": "松視2台",
+      "source": "Frankjin",
+      "ok": false,
+      "reason": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+    },
+    {
+      "name": "松視3台",
+      "source": "Frankjin",
+      "ok": false,
+      "reason": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+    },
+    {
+      "name": "Jenny For You",
+      "source": "Frankjin",
+      "ok": false,
+      "reason": "HTTPError: HTTP Error 404: Not Found"
+    },
+    {
+      "name": "Miami TV",
+      "source": "Frankjin",
+      "ok": true,
+      "reason": "HLS manifest"
+    },
+    {
+      "name": "VISIT-X",
+      "source": "Frankjin",
+      "ok": false,
+      "reason": "HTTPError: HTTP Error 404: Not Found"
+    },
+    {
+      "name": "START-575",
+      "source": "AtsushiVOD",
+      "ok": false,
+      "reason": "URLError: <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+      "name": "START-578",
+      "source": "AtsushiVOD",
+      "ok": false,
+      "reason": "URLError: <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+      "name": "START-576",
+      "source": "AtsushiVOD",
+      "ok": false,
+      "reason": "URLError: <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+      "name": "START-563",
+      "source": "AtsushiVOD",
+      "ok": false,
+      "reason": "URLError: <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+      "name": "START-566",
+      "source": "AtsushiVOD",
+      "ok": false,
+      "reason": "URLError: <urlopen error [Errno -2] Name or service not known>"
+    }
+  ]
+}
