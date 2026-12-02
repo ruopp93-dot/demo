@@ -1,6 +1,11 @@
 name: Auto-update IPTV combined playlist
 
 on:
+  push:
+    paths:
+      - 'iptv/check_movie_streams.py'
+      - 'iptv/update_playlist.py'
+      - '.github/workflows/iptv-playlist-update.yml'
   schedule:
     - cron: "27 */6 * * *"
   workflow_dispatch:
@@ -15,17 +20,19 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
     steps:
       - name: Checkout
         uses: actions/checkout@v4
       - name: Refresh and merge source playlists
         run: python3 iptv/update_playlist.py
+      - name: Check HLS availability of movie channels
+        run: python3 iptv/check_movie_streams.py
       - name: Commit generated playlist if changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add iptv/combined.m3u iptv/cache/
+          git add iptv/combined.m3u iptv/cache/ iptv/availability_report.json
           if git diff --cached --quiet; then
             echo "No changes"
           else
