@@ -1,0 +1,34 @@
+name: Auto-update IPTV combined playlist
+
+on:
+  schedule:
+    - cron: "27 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: iptv-playlist-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Refresh and merge source playlists
+        run: python3 iptv/update_playlist.py
+      - name: Commit generated playlist if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add iptv/combined.m3u iptv/cache/
+          if git diff --cached --quiet; then
+            echo "No changes"
+          else
+            git commit -m "Update combined IPTV playlist"
+            git push
+          fi
