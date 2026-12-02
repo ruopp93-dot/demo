@@ -1,236 +1,159 @@
 #!/usr/bin/env python3
-"""Refresh one standalone IPTV M3U from open upstream playlists.
+"""Build a single 18+ M3U of live TV plus individual videos.
 
-Requires only Python 3 standard library. Cached snapshots keep the last
-successfully fetched version of each source if it is temporarily offline.
+Preserve prior entries that worked for the TV user. Check any *new* URLs
+before adding them. Check is made from a GitHub runner, so cannot ensure
+playback in a different network or region. Exclude private/leaked/age-
+ambiguous footage and do not import those categories wholesale.
 """
 from __future__ import annotations
-
+import json
 import re
-import sys
+from concurrent.futures import ThreadPoolExecutor, as_completed
+from datetime import datetime, timezone
 from pathlib import Path
-from urllib.request import Request, urlopen
 from urllib.error import HTTPError, URLError
+from urllib.request import Request, urlopen
 
 ROOT = Path(__file__).resolve().parent
-CACHE = ROOT / "cache"
 OUTPUT = ROOT / "combined.m3u"
+REPORT = ROOT / "adult_availability_report.json"
 
 SOURCES = [
-    ("adult", [
-        "https://raw.githubusercontent.com/zwrt/IPTV/Files/Adult.m3u",
-    ], "18+"),
-    ("cinema_open", [
-        "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u",
-    ], "🎬 Кино на русском — открытые"),
-    ("cinema_catalog", [
-        "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u",
-    ], "🎬 Кино — большой список"),
-    ("cinema_freetv", [
-        "https://raw.githubusercontent.com/boxer180/RUSSIA_TV/main/IPTV.m3u",
-    ], "🎬 Кино — другие источники"),
-    ("cinema_extra_iptvru", [
-        "https://raw.githubusercontent.com/iptvru/iptv/main/ru%28ver48.0%29.m3u",
-    ], "🎬 Кино — IPTVru"),
-    ("cinema_extra_maxim", [
-        "https://raw.githubusercontent.com/MaximKiselev/iptv/main/playlist.m3u",
-    ], "🎬 Кино — MaximKiselev"),
-    ("cinema_extra_boxer", [
-        "https://raw.githubusercontent.com/boxer180/RUSSIA_TV/main/IPTV.m3u",
-    ], "🎬 Кино — RUSSIA_TV"),
-    ("cinema_extra_loganet", [
-        "https://raw.githubusercontent.com/loganettv/playlists/main/mega.m3u",
-    ], "🎬 Кино — Loganettv"),
-    ("russian", [
-        "https://raw.githubusercontent.com/LsMacox/iptv/main/playlist-working.m3u",
-    ], "Русскоязычные"),
-    ("reserve", [
-        "https://raw.githubusercontent.com/smolnp/IPTVru/gh-pages/IPTVstable.m3u8",
-        "https://smolnp.github.io/IPTVru/IPTVstable.m3u8",
-    ], "Российские (резерв)"),
+    ("zwrt", "https://raw.githubusercontent.com/zwrt/IPTV/Files/Adult.m3u", None),
+    ("TCatCloud", "https://raw.githubusercontent.com/TCatCloud/IPTV/Files/Adult.m3u", None),
+    ("Loganettv", "https://raw.githubusercontent.com/loganettv/playlists/main/mega.m3u", "Эротика"),
+    ("Frankjin", "https://raw.githubusercontent.com/Frankjin001/my-iptv-source/main/Adults.m3u", "成人"),
+    ("AtsushiVOD", "https://raw.githubusercontent.com/atsushi444/iptv/main/adult.m3u", "Mp4"),
 ]
+PROHIBITED = re.compile(
+    r"leak|leaked|private[ -]?video|偷拍|流出|underage|minor|schoolgirl|\bteen\b|\bjk\b",
+    re.IGNORECASE,
+)
 
 
-# The first list contains direct free broadcaster streams; extended lists
-# contain publicly indexed URLs with availability and rights not verified.
-CINEMA_IDS = {
-    "Smotrim100Klassika.ru@SD",
-    "Smotrim100Lyubov.ru@SD",
-    "Smotrim100Gorkogo.ru@SD",
-    "Smotrim100Muzhskoe.ru@SD",
-    "Smotrim100Prazdnik.ru@SD",
-    "Smotrim100Detskoe.ru@SD",
-}
-CINEMA_CATALOG_IDS = {
-    "AmediaHit.ru@SD",
-    "Bollywood.ru@HD",
-    "Cinema.ru@SD",
-    "Domkino.ru@SD",
-    "DomkinoPremium.ru@SD",
-    "Evrokino.ru@SD",
-    "IllusionPlus.ru@SD",
-    "IndiyskoyeKino.ru@SD",
-    "Kineko.ru@HD",
-    "Kino24.ru@SD",
-    "KinoTV.ru@SD",
-    "KinoHit.ru@SD",
-    "Kinokomedija.ru@SD",
-    "Kinomix.ru@SD",
-    "Kinopokaz.ru@SD",
-    "Kinopremyera.ru@SD",
-    "Kinosemja.ru@SD",
-    "Kinoseriya.ru@SD",
-    "Kinosvidanie.ru@SD",
-    "Kinouzhas.ru@SD",
-    "MirSeriala.ru@SD",
-    "MosfilmGoldCollection.ru@SD",
-    "Muzhskoekino.ru@SD",
-    "NasheLubimoeKino.ru@SD",
-    "NasheNovoeKino.ru@SD",
-    "RodnoeKino.ru@SD",
-    "StarCinema.ru@SD",
-    "STARTAir.ru@SD",
-    "STARTWorld.ru@SD",
-    "TV1000RussianKinoGlobal.ru@SD",
-    "vijuTV1000.ru@SD",
-    "vijuTV1000action.ru@SD",
-    "vijuTV1000russkoe.ru@SD",
-    "vijuPlusMegahit.ru@HD",
-    "vijuPlusPremiere.ru@HD",
-    "vijuPlusSerial.ru@HD",
-    "vijuPlusComedy.ru@HD",
-    "VelvetSovetskoeKino.ru@HD",
-    "VelvetEuropeanMovies.ru@HD",
-    "VelvetMentovskiyeSerialy.ru@HD",
-}
-CINEMA_FREETV_NAMES = {
-    "Смотрим Кино и сериалы HD",
-    "Смотрим Мелодрамы HD",
-    "Смотрим Детям",
-    "BackusTV",
-    "BackusTV Страшное",
-}
-FAILED_HOSTS = ("http://31.148.48.15/", "https://31.148.48.15/")
+def fetch(url: str, limit: int = 8_000_000, timeout: int = 15) -> tuple[bytes,str,str]:
+    req = Request(url, headers={
+        "User-Agent": "VLC/3.0.20 LibVLC/3.0.20",
+        "Accept": "application/vnd.apple.mpegurl, application/x-mpegURL, video/*, */*",
+        "Range": "bytes=0-4095",
+    })
+    with urlopen(req, timeout=timeout) as resp:
+        data = resp.read(limit)
+        return data, resp.headers.get("Content-Type",""), resp.geturl()
 
 
-def count_channels(raw: str) -> int:
-    return sum(1 for line in raw.splitlines() if line.startswith("#EXTINF:"))
+def source_contents(url: str) -> str:
+    request = Request(url, headers={"User-Agent": "Mozilla/5.0"})
+    with urlopen(request, timeout=25) as f:
+        txt = f.read(8_000_000).decode("utf-8-sig", "replace")
+    if "#EXTINF" not in txt:
+        raise ValueError("source has no entries")
+    return txt
 
 
-def load(urls: list[str], name: str) -> str:
-    cache_file = CACHE / (name + ".m3u")
-    for url in urls:
-        try:
-            req = Request(url, headers={"User-Agent": "Mozilla/5.0 IPTV-Playlist-Merger"})
-            with urlopen(req, timeout=30) as response:
-                raw = response.read(8_000_000).decode("utf-8-sig", errors="replace")
-            if not raw.lstrip().startswith("#EXTM3U") or count_channels(raw) < 3:
-                raise ValueError("invalid or empty M3U")
-            cache_file.write_text(raw.replace("\r\n", "\n"), encoding="utf-8")
-            print(f"{name}: loaded {count_channels(raw)} entries from {url}")
-            return raw
-        except (HTTPError, URLError, TimeoutError, ValueError, OSError) as exc:
-            print(f"{name}: source unavailable ({url}): {exc}", file=sys.stderr)
-    if cache_file.exists():
-        raw = cache_file.read_text(encoding="utf-8-sig")
-        if raw.startswith("#EXTM3U") and count_channels(raw) > 0:
-            print(f"{name}: using last cached snapshot ({count_channels(raw)} entries)")
-            return raw
-    print(f"{name}: no usable playlist yet", file=sys.stderr)
-    return ""
-
-
-def entries(raw: str, default_group: str):
-    info = None
-    extras = []
+def items(raw: str):
+    meta = None
+    options = []
     for line in raw.splitlines():
         line = line.strip()
         if line.startswith("#EXTINF:"):
-            info, extras = line, []
-        elif info and line.startswith("#"):
-            if line.startswith(("#EXTVLCOPT:", "#KODIPROP:", "#EXTGRP:", "#EXTHTTP:")):
-                extras.append(line)
-        elif info and line.startswith(("https://", "http://")):
-            if not re.search(r'group-title="[^"]+"', info):
-                prefix, sep, title = info.partition(",")
-                if sep:
-                    info = prefix + ' group-title="' + default_group + '",' + title
-            elif default_group == "18+":
-                info = re.sub(r'group-title="[^"]+"', 'group-title="18+"', info)
-            yield [info, *extras, line], line
-            info, extras = None, []
+            meta, options = line, []
+        elif meta and line.startswith("#"):
+            if line.startswith(("#EXTVLCOPT:", "#KODIPROP:")):
+                options.append(line)
+        elif meta and line.startswith(("http://", "https://")):
+            yield meta, options, line
+            meta, options = None, []
 
 
-def main() -> None:
-    CACHE.mkdir(parents=True, exist_ok=True)
-    result = ['#EXTM3U url-tvg="https://iptvx.one/EPG" x-tvg-url="https://iptvx.one/EPG"']
-    seen = set()
-    counts = {}
-    for name, urls, group in SOURCES:
-        raw = load(urls, name)
-        count = 0
-        film_ids_seen = set()
-        film_names_seen = set()
-        items = list(entries(raw, group))
-        if name == "cinema_catalog":
-            # Prefer HTTPS over HTTP within each named channel if available.
-            items.sort(key=lambda item: 0 if item[1].startswith("https://") else 1)
-        for lines, url in items:
-            # The user's TV consistently fails to play streams from this host.
-            if url.startswith(FAILED_HOSTS):
+def probe(url: str) -> tuple[bool,str]:
+    try:
+        data, ctype, final_url = fetch(url, limit=4096, timeout=9)
+        ctype = ctype.lower()
+        if data.lstrip().startswith(b"#EXTM3U"):
+            text = data.decode("utf-8-sig", "replace")
+            if not any(x in text for x in ("#EXT-X-STREAM-INF", "#EXT-X-TARGETDURATION", "#EXTINF")):
+                return False,"Not a media playlist"
+            return True,"HLS manifest"
+        if b"ftyp" in data[:32] and ("video/" in ctype or "octet-stream" in ctype or ".mp4" in final_url):
+            return True,"MP4"
+        if ("video/mp2t" in ctype or "video/mpeg" in ctype) and data:
+            return True,"MPEG-TS"
+        return False,"No recognized video/HLS response: " + ctype[:45]
+    except Exception as exc:
+        return False,(type(exc).__name__ + ": " + str(exc))[:120]
+
+
+def main():
+    old = OUTPUT.read_text(encoding="utf-8-sig") if OUTPUT.exists() else "#EXTM3U\n"
+    preserved = {}
+    for meta, opts, url in items(old):
+        if 'group-title="18+' in meta or 'group-title="18+"' in meta:
+            preserved[url] = (meta, opts)
+    fresh = {}
+    source_stats = {}
+    for label, url, required_group in SOURCES:
+        try:
+            raw = source_contents(url)
+        except Exception as exc:
+            source_stats[label] = {"error":type(exc).__name__}
+            continue
+        selected = 0
+        for meta, options, stream in items(raw):
+            group = (re.search(r'group-title="([^"]+)"',meta) or [None,""])[1]
+            name = meta.partition(",")[2]
+            if required_group is not None and group != required_group:
                 continue
-            if name == "cinema_open":
-                # Keep only direct broadcaster feeds of a few freely available
-                # Russian-language movie channels, not pay-TV restreams.
-                match = re.search(r'tvg-id="([^"]+)"', lines[0])
-                channel_id = match.group(1) if match else ""
-                if channel_id not in CINEMA_IDS or not url.startswith("https://stream.smotrim.ru/"):
-                    continue
-                if channel_id in film_ids_seen:
-                    continue
-                film_ids_seen.add(channel_id)
-                translate = {
-                    "Smotrim100Klassika.ru@SD": "Смотрим 100% Классика",
-                    "Smotrim100Lyubov.ru@SD": "Смотрим 100% Любовь",
-                    "Smotrim100Gorkogo.ru@SD": "Смотрим 100% Горького",
-                    "Smotrim100Muzhskoe.ru@SD": "Смотрим 100% Мужское",
-                    "Smotrim100Prazdnik.ru@SD": "Смотрим 100% Праздник",
-                    "Smotrim100Detskoe.ru@SD": "Смотрим 100% Детское",
-                }
-                prefix, comma, old_name = lines[0].partition(",")
-                if comma:
-                    lines[0] = prefix + "," + translate.get(channel_id, old_name)
-            if name == "cinema_catalog":
-                match = re.search(r'tvg-id="([^"]+)"', lines[0])
-                channel_id = match.group(1) if match else ""
-                if channel_id not in CINEMA_CATALOG_IDS or channel_id in film_ids_seen:
-                    continue
-                film_ids_seen.add(channel_id)
-            if name == "cinema_freetv":
-                channel_name = lines[0].partition(",")[2].strip()
-                if channel_name not in CINEMA_FREETV_NAMES or channel_name in film_names_seen:
-                    continue
-                film_names_seen.add(channel_name)
-                lines[0] = re.sub(r'group-title="[^"]+"',
-                                  'group-title="' + group + '"', lines[0])
-            if name.startswith("cinema_extra_"):
-                original_group = (re.search(r'group-title="([^"]+)"', lines[0]) or [None, ""])[1]
-                expected_group = "Фильмовые" if name == "cinema_extra_iptvru" else "Кино"
-                if original_group != expected_group:
-                    continue
-                lines[0] = re.sub(r'group-title="[^"]+"',
-                                  'group-title="' + group + '"', lines[0])
-            if url in seen:
+            if label == "AtsushiVOD" and not stream.lower().split("?")[0].endswith(".mp4"):
                 continue
-            seen.add(url)
-            result.extend(lines)
-            count += 1
-        counts[name] = count
-    if not seen:
-        raise SystemExit("No playlist sources available: refusing to overwrite output")
-    OUTPUT.write_text("\n".join(result) + "\n", encoding="utf-8")
-    print(f"Wrote {OUTPUT}: {len(seen)} streams from {counts}")
+            if PROHIBITED.search(name) or PROHIBITED.search(group):
+                continue
+            # Only direct URLs, not embedded GitHub playlists or leaked media.
+            if "raw.githubusercontent.com" in stream:
+                continue
+            if stream in preserved or stream in fresh:
+                continue
+            category = "18+ · Видео" if label == "AtsushiVOD" else "18+ · Эфир"
+            header = re.sub(r'group-title="[^"]+"', 'group-title="'+category+'"', meta)
+            if 'group-title="' not in header:
+                prefix, sep, title = header.partition(",")
+                header = prefix + ' group-title="'+category+'",' + title if sep else header
+            fresh[stream] = (header, options, label)
+            selected += 1
+        source_stats[label] = {"candidates":selected}
+    outcomes = {}
+    with ThreadPoolExecutor(max_workers=12) as executor:
+        jobs = {executor.submit(probe, url):url for url in fresh}
+        for job in as_completed(jobs):
+            url=jobs[job]
+            try:
+                outcomes[url]=job.result()
+            except Exception as exc:
+                outcomes[url]=(False,type(exc).__name__)
+    added = 0
+    result = ['#EXTM3U']
+    for url, (meta, opts) in preserved.items():
+        result.extend([meta,*opts,url])
+    for url, (meta, opts, label) in fresh.items():
+        if outcomes[url][0]:
+            result.extend([meta,*opts,url])
+            added += 1
+    OUTPUT.write_text("\n".join(result)+"\n", encoding="utf-8")
+    REPORT.write_text(json.dumps({
+        "checked_at_utc":datetime.now(timezone.utc).isoformat(),
+        "previous_18plus":len(preserved),
+        "candidates":len(fresh),
+        "added":added,
+        "excluded_unavailable":len(fresh)-added,
+        "total_18plus":len(preserved)+added,
+        "source_stats":source_stats,
+        "checks": [{"name":info[0].partition(",")[2], "source":info[2],
+                    "ok":outcomes[u][0], "reason":outcomes[u][1]}
+                   for u,info in fresh.items()]
+    },ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+    print(f"18+ kept={len(preserved)} new={added}/{len(fresh)} total={len(preserved)+added}")
 
 
-if __name__ == "__main__":
+if __name__=="__main__":
     main()
