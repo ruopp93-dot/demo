@@ -1,0 +1,325 @@
+{
+  "checked_at_utc": "2026-12-02T19:33:27.610695+00:00",
+  "scope": "HLS movie and series channels",
+  "checked": 63,
+  "reachable": 23,
+  "unreachable": 40,
+  "note": "Checked from a GitHub runner; geoblocking or a failed segment may still prevent playback on Android TV.",
+  "channels": [
+    {
+      "channel": "Смотрим 100% Детское",
+      "reachable": true,
+      "result": "HLS manifest accessible"
+    },
+    {
+      "channel": "Смотрим 100% Горького",
+      "reachable": true,
+      "result": "HLS manifest accessible"
+    },
+    {
+      "channel": "Смотрим 100% Классика",
+      "reachable": true,
+      "result": "HLS manifest accessible"
+    },
+    {
+      "channel": "Смотрим 100% Любовь",
+      "reachable": true,
+      "result": "HLS manifest accessible"
+    },
+    {
+      "channel": "Смотрим 100% Мужское",
+      "reachable": true,
+      "result": "HLS manifest accessible"
+    },
+    {
+      "channel": "Смотрим 100% Праздник",
+      "reachable": true,
+      "result": "HLS manifest accessible"
+    },
+    {
+      "channel": "Cinema (1080p)",
+      "reachable": true,
+      "result": "HLS manifest accessible"
+    },
+    {
+      "channel": "Dom kino (1080p)",
+      "reachable": true,
+      "result": "HLS manifest accessible"
+    },
+    {
+      "channel": "Evrokino (576p)",
+      "reachable": false,
+      "result": "HTTP 403"
+    },
+    {
+      "channel": "Indiyskoye Kino (1080p)",
+      "reachable": true,
+      "result": "HLS manifest accessible"
+    },
+    {
+      "channel": "KinoHit (1080p)",
+      "reachable": true,
+      "result": "HLS manifest accessible"
+    },
+    {
+      "channel": "Kinokomedija (576p)",
+      "reachable": false,
+      "result": "HTTP 403"
+    },
+    {
+      "channel": "Kinomix (576p)",
+      "reachable": false,
+      "result": "HTTP 403"
+    },
+    {
+      "channel": "Kinopokaz (1080p)",
+      "reachable": true,
+      "result": "HLS manifest accessible"
+    },
+    {
+      "channel": "Kinopremyera (1080p)",
+      "reachable": true,
+      "result": "HLS manifest accessible"
+    },
+    {
+      "channel": "Kinosemja (576p)",
+      "reachable": false,
+      "result": "HTTP 403"
+    },
+    {
+      "channel": "Kinoseriya (576p)",
+      "reachable": true,
+      "result": "HLS manifest accessible"
+    },
+    {
+      "channel": "Kinosvidanie (1080p)",
+      "reachable": true,
+      "result": "HLS manifest accessible"
+    },
+    {
+      "channel": "Kinouzhas (576p)",
+      "reachable": false,
+      "result": "HTTP 403"
+    },
+    {
+      "channel": "Mosfilm Gold Collection (576p)",
+      "reachable": false,
+      "result": "HTTP 403"
+    },
+    {
+      "channel": "Muzhskoe kino (576p)",
+      "reachable": false,
+      "result": "HTTP 403"
+    },
+    {
+      "channel": "Nashe Novoe Kino (1080p)",
+      "reachable": true,
+      "result": "HLS manifest accessible"
+    },
+    {
+      "channel": "Rodnoe Kino (1080p)",
+      "reachable": true,
+      "result": "HLS manifest accessible"
+    },
+    {
+      "channel": "Star Cinema",
+      "reachable": true,
+      "result": "HLS manifest accessible"
+    },
+    {
+      "channel": "START World (576p)",
+      "reachable": false,
+      "result": "HTTP 403"
+    },
+    {
+      "channel": "Velvet. European Movies (1080p)",
+      "reachable": false,
+      "result": "URLError: <urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1081)>"
+    },
+    {
+      "channel": "Velvet. Mentovskiye Serialy (1080p)",
+      "reachable": false,
+      "result": "URLError: <urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1081)>"
+    },
+    {
+      "channel": "Velvet. Sovetskoe Kino (1080p)",
+      "reachable": false,
+      "result": "URLError: <urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1081)>"
+    },
+    {
+      "channel": "viju TV1000 (576p)",
+      "reachable": false,
+      "result": "HTTP 403"
+    },
+    {
+      "channel": "viju TV1000 action (1080p)",
+      "reachable": true,
+      "result": "HLS manifest accessible"
+    },
+    {
+      "channel": "viju TV1000 russkoe (1080p)",
+      "reachable": true,
+      "result": "HLS manifest accessible"
+    },
+    {
+      "channel": "КИНОТВ (576p)",
+      "reachable": false,
+      "result": "URLError: <urlopen error timed out>"
+    },
+    {
+      "channel": "Amedia Hit (1080p)",
+      "reachable": false,
+      "result": "HTTP 403"
+    },
+    {
+      "channel": "Bollywood HD (576p)",
+      "reachable": false,
+      "result": "HTTP 404"
+    },
+    {
+      "channel": "Dom kino Premium (576p)",
+      "reachable": false,
+      "result": "HTTP 503"
+    },
+    {
+      "channel": "Illusion+ (576p)",
+      "reachable": false,
+      "result": "HTTP 404"
+    },
+    {
+      "channel": "Kineko HD (1080p)",
+      "reachable": false,
+      "result": "URLError: <urlopen error timed out>"
+    },
+    {
+      "channel": "Kino 24 (720p)",
+      "reachable": false,
+      "result": "URLError: <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+      "channel": "Mir Seriala (576p)",
+      "reachable": false,
+      "result": "HTTP 404"
+    },
+    {
+      "channel": "Nashe Lubimoe Kino (576p)",
+      "reachable": false,
+      "result": "URLError: <urlopen error timed out>"
+    },
+    {
+      "channel": "START Air (1080p)",
+      "reachable": false,
+      "result": "HTTP 404"
+    },
+    {
+      "channel": "TV1000 Russian Kino Global",
+      "reachable": false,
+      "result": "ValueError: HTTP response is not an M3U8 manifest"
+    },
+    {
+      "channel": "viju+ Comedy HD (1080p)",
+      "reachable": false,
+      "result": "HTTP 403"
+    },
+    {
+      "channel": "viju+ Megahit HD (1080p)",
+      "reachable": false,
+      "result": "HTTP 403"
+    },
+    {
+      "channel": "viju+ Premiere HD (1080p)",
+      "reachable": false,
+      "result": "HTTP 403"
+    },
+    {
+      "channel": "viju+ Serial HD (1080p)",
+      "reachable": false,
+      "result": "HTTP 403"
+    },
+    {
+      "channel": "Смотрим Кино и сериалы HD",
+      "reachable": true,
+      "result": "HLS manifest accessible"
+    },
+    {
+      "channel": "Смотрим Мелодрамы HD",
+      "reachable": false,
+      "result": "HTTP 503"
+    },
+    {
+      "channel": "Смотрим Детям",
+      "reachable": false,
+      "result": "HTTP 503"
+    },
+    {
+      "channel": "BackusTV",
+      "reachable": false,
+      "result": "URLError: <urlopen error timed out>"
+    },
+    {
+      "channel": "BackusTV Страшное",
+      "reachable": false,
+      "result": "URLError: <urlopen error timed out>"
+    },
+    {
+      "channel": "viju+ Comedy",
+      "reachable": false,
+      "result": "HTTP 404"
+    },
+    {
+      "channel": "viju+ Sport",
+      "reachable": false,
+      "result": "URLError: <urlopen error timed out>"
+    },
+    {
+      "channel": "Дом Кино",
+      "reachable": true,
+      "result": "HLS manifest accessible"
+    },
+    {
+      "channel": "alpha Cinema",
+      "reachable": false,
+      "result": "URLError: <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+      "channel": "Новый Русский",
+      "reachable": false,
+      "result": "URLError: <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+      "channel": "НТВ Сериал",
+      "reachable": false,
+      "result": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+    },
+    {
+      "channel": "НТВ Хит",
+      "reachable": false,
+      "result": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+    },
+    {
+      "channel": "Amedia Premium",
+      "reachable": false,
+      "result": "URLError: <urlopen error timed out>"
+    },
+    {
+      "channel": "Смотрим Честный Детектив",
+      "reachable": true,
+      "result": "HLS manifest accessible"
+    },
+    {
+      "channel": "FX Movie Channel",
+      "reachable": false,
+      "result": "URLError: <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+      "channel": "CinemaWorld",
+      "reachable": false,
+      "result": "HTTP 401"
+    },
+    {
+      "channel": "MovieSphere",
+      "reachable": true,
+      "result": "HLS manifest accessible"
+    }
+  ]
+}
