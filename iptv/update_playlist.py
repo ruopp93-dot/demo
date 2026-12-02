@@ -23,6 +23,12 @@ SOURCES = [
     ("cinema_open", [
         "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u",
     ], "🎬 Кино на русском — открытые"),
+    ("cinema_catalog", [
+        "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u",
+    ], "🎬 Кино — большой список"),
+    ("cinema_freetv", [
+        "https://raw.githubusercontent.com/boxer180/RUSSIA_TV/main/IPTV.m3u",
+    ], "🎬 Кино — другие источники"),
     ("russian", [
         "https://raw.githubusercontent.com/LsMacox/iptv/main/playlist-working.m3u",
     ], "Русскоязычные"),
@@ -33,8 +39,8 @@ SOURCES = [
 ]
 
 
-# Publicly listed broadcaster-owned Russian-language film streams.
-# Do not include third-party relays of paid premium channels here.
+# The first list contains direct free broadcaster streams; extended lists
+# contain publicly indexed URLs with availability and rights not verified.
 CINEMA_IDS = {
     "Smotrim100Klassika.ru@SD",
     "Smotrim100Lyubov.ru@SD",
@@ -42,6 +48,55 @@ CINEMA_IDS = {
     "Smotrim100Muzhskoe.ru@SD",
     "Smotrim100Prazdnik.ru@SD",
     "Smotrim100Detskoe.ru@SD",
+}
+CINEMA_CATALOG_IDS = {
+    "AmediaHit.ru@SD",
+    "Bollywood.ru@HD",
+    "Cinema.ru@SD",
+    "Domkino.ru@SD",
+    "DomkinoPremium.ru@SD",
+    "Evrokino.ru@SD",
+    "IllusionPlus.ru@SD",
+    "IndiyskoyeKino.ru@SD",
+    "Kineko.ru@HD",
+    "Kino24.ru@SD",
+    "KinoTV.ru@SD",
+    "KinoHit.ru@SD",
+    "Kinokomedija.ru@SD",
+    "Kinomix.ru@SD",
+    "Kinopokaz.ru@SD",
+    "Kinopremyera.ru@SD",
+    "Kinosemja.ru@SD",
+    "Kinoseriya.ru@SD",
+    "Kinosvidanie.ru@SD",
+    "Kinouzhas.ru@SD",
+    "MirSeriala.ru@SD",
+    "MosfilmGoldCollection.ru@SD",
+    "Muzhskoekino.ru@SD",
+    "NasheLubimoeKino.ru@SD",
+    "NasheNovoeKino.ru@SD",
+    "RodnoeKino.ru@SD",
+    "StarCinema.ru@SD",
+    "STARTAir.ru@SD",
+    "STARTWorld.ru@SD",
+    "TV1000RussianKinoGlobal.ru@SD",
+    "vijuTV1000.ru@SD",
+    "vijuTV1000action.ru@SD",
+    "vijuTV1000russkoe.ru@SD",
+    "vijuPlusMegahit.ru@HD",
+    "vijuPlusPremiere.ru@HD",
+    "vijuPlusSerial.ru@HD",
+    "vijuPlusComedy.ru@HD",
+    "VelvetSovetskoeKino.ru@HD",
+    "VelvetEuropeanMovies.ru@HD",
+    "VelvetMentovskiyeSerialy.ru@HD",
+}
+CINEMA_FREETV_NAMES = {
+    "Смотрим Кино и сериалы HD",
+    "Смотрим Мелодрамы HD",
+    "Смотрим Детям",
+    "BackusTV",
+    "BackusTV Страшное",
 }
 FAILED_HOSTS = ("http://31.148.48.15/", "https://31.148.48.15/")
 
@@ -103,7 +158,12 @@ def main() -> None:
         raw = load(urls, name)
         count = 0
         film_ids_seen = set()
-        for lines, url in entries(raw, group):
+        film_names_seen = set()
+        items = list(entries(raw, group))
+        if name == "cinema_catalog":
+            # Prefer HTTPS over HTTP within each named channel if available.
+            items.sort(key=lambda item: 0 if item[1].startswith("https://") else 1)
+        for lines, url in items:
             # The user's TV consistently fails to play streams from this host.
             if url.startswith(FAILED_HOSTS):
                 continue
@@ -128,6 +188,19 @@ def main() -> None:
                 prefix, comma, old_name = lines[0].partition(",")
                 if comma:
                     lines[0] = prefix + "," + translate.get(channel_id, old_name)
+            if name == "cinema_catalog":
+                match = re.search(r'tvg-id="([^"]+)"', lines[0])
+                channel_id = match.group(1) if match else ""
+                if channel_id not in CINEMA_CATALOG_IDS or channel_id in film_ids_seen:
+                    continue
+                film_ids_seen.add(channel_id)
+            if name == "cinema_freetv":
+                channel_name = lines[0].partition(",")[2].strip()
+                if channel_name not in CINEMA_FREETV_NAMES or channel_name in film_names_seen:
+                    continue
+                film_names_seen.add(channel_name)
+                lines[0] = re.sub(r'group-title="[^"]+"',
+                                  'group-title="' + group + '"', lines[0])
             if url in seen:
                 continue
             seen.add(url)
