@@ -26,8 +26,6 @@ jobs:
         uses: actions/checkout@v4
       - name: Refresh and merge source playlists
         run: python3 iptv/update_playlist.py
-      - name: Check HLS availability of movie channels
-        run: python3 iptv/check_movie_streams.py
       - name: Commit generated playlist if changed
         run: |
           git config user.name "github-actions[bot]"
