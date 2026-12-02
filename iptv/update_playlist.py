@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Refresh one standalone IPTV M3U from three upstream playlists.
+"""Refresh one standalone IPTV M3U from open upstream playlists.
 
 Requires only Python 3 standard library. Cached snapshots keep the last
 successfully fetched version of each source if it is temporarily offline.
@@ -20,6 +20,9 @@ SOURCES = [
     ("adult", [
         "https://raw.githubusercontent.com/zwrt/IPTV/Files/Adult.m3u",
     ], "18+"),
+    ("cinema_open", [
+        "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u",
+    ], "🎬 Кино на русском — открытые"),
     ("russian", [
         "https://raw.githubusercontent.com/LsMacox/iptv/main/playlist-working.m3u",
     ], "Русскоязычные"),
@@ -28,6 +31,19 @@ SOURCES = [
         "https://smolnp.github.io/IPTVru/IPTVstable.m3u8",
     ], "Российские (резерв)"),
 ]
+
+
+# Publicly listed broadcaster-owned Russian-language film streams.
+# Do not include third-party relays of paid premium channels here.
+CINEMA_IDS = {
+    "Smotrim100Klassika.ru@SD",
+    "Smotrim100Lyubov.ru@SD",
+    "Smotrim100Gorkogo.ru@SD",
+    "Smotrim100Muzhskoe.ru@SD",
+    "Smotrim100Prazdnik.ru@SD",
+    "Smotrim100Detskoe.ru@SD",
+}
+FAILED_HOSTS = ("http://31.148.48.15/", "https://31.148.48.15/")
 
 
 def count_channels(raw: str) -> int:
@@ -86,7 +102,32 @@ def main() -> None:
     for name, urls, group in SOURCES:
         raw = load(urls, name)
         count = 0
+        film_ids_seen = set()
         for lines, url in entries(raw, group):
+            # The user's TV consistently fails to play streams from this host.
+            if url.startswith(FAILED_HOSTS):
+                continue
+            if name == "cinema_open":
+                # Keep only direct broadcaster feeds of a few freely available
+                # Russian-language movie channels, not pay-TV restreams.
+                match = re.search(r'tvg-id="([^"]+)"', lines[0])
+                channel_id = match.group(1) if match else ""
+                if channel_id not in CINEMA_IDS or not url.startswith("https://stream.smotrim.ru/"):
+                    continue
+                if channel_id in film_ids_seen:
+                    continue
+                film_ids_seen.add(channel_id)
+                translate = {
+                    "Smotrim100Klassika.ru@SD": "Смотрим 100% Классика",
+                    "Smotrim100Lyubov.ru@SD": "Смотрим 100% Любовь",
+                    "Smotrim100Gorkogo.ru@SD": "Смотрим 100% Горького",
+                    "Smotrim100Muzhskoe.ru@SD": "Смотрим 100% Мужское",
+                    "Smotrim100Prazdnik.ru@SD": "Смотрим 100% Праздник",
+                    "Smotrim100Detskoe.ru@SD": "Смотрим 100% Детское",
+                }
+                prefix, comma, old_name = lines[0].partition(",")
+                if comma:
+                    lines[0] = prefix + "," + translate.get(channel_id, old_name)
             if url in seen:
                 continue
             seen.add(url)
