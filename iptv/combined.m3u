@@ -303,3 +303,1227 @@ http://m.live.net.sa:1935/live/sunnah/playlist.m3u8
 https://dzkyvlfyge.erbvr.com/PeaceTvEnglish/index.m3u8
 #EXTINF:-1 tvg-id="HudaTV.eg@SD" tvg-logo="https://i.imgur.com/1UUjU26.png" group-title="🕌 Ислам" tvg-name="Huda TV",Huda TV
 https://cdn.bestream.io:19360/elfaro1/elfaro1.m3u8
+#EXTINF:-1 tvg-id="doverie" tvg-name="Москва. Доверие" tvg-logo="https://app.playlistbox.com/icon/1pBwDQkeR5089Zq01JM2yrY7KNbnjLzG.png" group-title="🎬 Кино — IPTVru", Москва. Доверие
+#EXTGRP:Фильмовые
+https://rt-mos-htlive.cdn.ngenix.net/hls/CH_R04_DOVERIE/variant.m3u8
+#EXTINF:-1 tvg-id="okino" tvg-name="О!Кино" tvg-logo="https://app.playlistbox.com/icon/1pBwDQkeR5089ZqVz0o2yrY7KNbnjLzG.png" group-title="🎬 Кино — IPTVru", О!Кино
+#EXTGRP:Фильмовые
+http://193.33.240.8:8080/nashe/index.m3u8
+#EXTINF:-1 tvg-id="ntv-xit" tvg-name="НТВ Хит" tvg-logo="https://app.playlistbox.com/icon/8aNGL5kdnv361goaK1MXVmPjYb7BWK4E.png" group-title="🎬 Кино — IPTVru", НТВ Хит
+#EXTGRP:Фильмовые
+http://cdn.ntv.ru/th_hit/mono.m3u8
+#EXTINF:-1 tvg-id="ntv-serial" tvg-name="НТВ Сериал" tvg-logo="https://app.playlistbox.com/icon/YyWKm9lLEGakqPMQm3MBOnNdRr06XV32.png" group-title="🎬 Кино — IPTVru", НТВ Сериал
+#EXTGRP:Фильмовые
+http://cdn.ntv.ru/th_serial/mono.m3u8
+#EXTINF:-1 tvg-id="ntv-pravo" tvg-name="НТВ Право" tvg-logo="https://app.playlistbox.com/icon/KPkNpg4maGY0QJolWGZWLRnbqy328jAv.png" group-title="🎬 Кино — IPTVru", НТВ Право
+#EXTGRP:Фильмовые
+http://cdn.ntv.ru/th_pravo/mono.m3u8
+#EXTINF:-1 tvg-id="evrokino" tvg-name="Еврокино" tvg-logo="https://app.playlistbox.com/icon/73JdNBAn1Kmr52ZKgAZ9qgWpjewz6vyk.png" group-title="🎬 Кино — IPTVru", Еврокино
+#EXTGRP:Фильмовые
+http://176.74.80.162:8099/EuroKino/index.m3u8
+#EXTINF:-1 tvg-id="shot-tv" tvg-name="Shot TV" tvg-logo="https://app.playlistbox.com/icon/N7gAKaznkE1ybVxBOEM0PGQ4d98RpY2O.png" group-title="🎬 Кино — IPTVru", Shot TV
+#EXTGRP:Фильмовые
+http://93.189.224.202:82/live/Ch23/index.m3u8
+#EXTINF:-1 tvg-id="atv-kinoman" tvg-name="ATV Kinoman" tvg-logo="https://app.playlistbox.com/icon/5YDKwr2BqLzpgZeqegZVW8J7GyvOXld6.png" group-title="🎬 Кино — IPTVru", ATV Kinoman
+#EXTGRP:Фильмовые
+http://45.159.74.13:80/Kinoman/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="312-kino" tvg-name="312 Кино" tvg-logo="https://app.playlistbox.com/icon/Q97O6Vp54NE2yxmOzJZLKe3Pjln8qJAm.png" group-title="🎬 Кино — IPTVru", 312 Кино
+#EXTGRP:Фильмовые
+http://176.126.166.43:1935/live/312kino/playlist.m3u8
+#EXTINF:-1 tvg-name="Kion ХИТ" tvg-logo="https://app.playlistbox.com/icon/82YEm9Vw51D0poVW07xNr4jQPOGd7KJb.png" group-title="🎬 Кино — IPTVru", Kion ХИТ
+#EXTGRP:Фильмовые
+http://ch01.spr24.net/7310/playlist.m3u8?token=Ti8qDtheX2PUkt
+#EXTINF:-1 tvg-id="kinoxit" tvg-name="Кинохит HD" tvg-logo="https://app.playlistbox.com/icon/keYB3LgjD7G8WdoDyYxAXpwKq5mPJvV9.png" group-title="🎬 Кино — IPTVru", Кинохит HD
+#EXTGRP:Фильмовые
+http://31.40.155.227:9595/play/Kinohit_HD
+#EXTINF:-1 tvg-id="kinomiks" tvg-name="Киномикс HD" tvg-logo="https://app.playlistbox.com/icon/nV5EYdPgA0beWmo28XMl2Qpvy9L6KJa3.png" group-title="🎬 Кино — IPTVru", Киномикс HD
+#EXTGRP:Фильмовые
+http://31.40.155.227:9595/play/Kinomiks_HD
+#EXTINF:-1 tvg-id="kinopremiera-hd" tvg-name="Кинопремьера HD" tvg-logo="https://app.playlistbox.com/icon/byYJGdpa7X3k5mZdEGorv4jR21qgEADK.png" group-title="🎬 Кино — IPTVru", Кинопремьера HD
+#EXTGRP:Фильмовые
+http://31.40.155.227:9595/play/kinopremera_hd
+#EXTINF:-1 tvg-id="kinosemiya" tvg-name="Киносемья" tvg-logo="https://app.playlistbox.com/icon/W8yEqmeblB579jow62ZOK3Vvd1QJARY2.png" group-title="🎬 Кино — IPTVru", Киносемья
+#EXTGRP:Фильмовые
+https://cdn.voka.tv/live/79.m3u8
+#EXTINF:-1 tvg-id="kinosemiya" tvg-name="Киносемья HD" tvg-logo="https://app.playlistbox.com/icon/W8yEqmeblB579jow62ZOK3Vvd1QJARY2.png" group-title="🎬 Кино — IPTVru", Киносемья HD
+#EXTGRP:Фильмовые
+http://31.40.155.227:9595/play/Kinosem'ya_HD
+#EXTINF:-1 tvg-id="kinosvidanie" tvg-name="Киносвидание" tvg-logo="https://app.playlistbox.com/icon/Blgyq19r83p50mxY9axVkQXvADRObGP7.png" group-title="🎬 Кино — IPTVru", Киносвидание
+#EXTGRP:Фильмовые
+http://31.40.155.227:9595/play/kinosvidanie
+#EXTINF:-1 tvg-id="kinosvidanie" tvg-name="Киносвидание HD" tvg-logo="https://app.playlistbox.com/icon/Blgyq19r83p50mxY9axVkQXvADRObGP7.png" group-title="🎬 Кино — IPTVru", Киносвидание HD
+#EXTGRP:Фильмовые
+http://94.41.84.95:4022/udp/239.98.2.53:1234
+#EXTINF:-1 tvg-id="indiyskoe-kino" tvg-name="Индийское кино" tvg-logo="https://app.playlistbox.com/icon/ma2dV6vG79n1geMrKaZQ3EDLAN4b5ryw.png" group-title="🎬 Кино — IPTVru", Индийское кино
+#EXTGRP:Фильмовые
+http://45.11.139.43:8081/stream/jimi/hls/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="КиноМеню HD" tvg-logo="https://assets-iptv2022.cdnvideo.ru/static/channel/10286/logo_256_1658736631.png" group-title="🎬 Кино — IPTVru", КиноМеню HD
+#EXTGRP:Фильмовые
+http://cdn-lb.iptv2022.com/p/uSOjPXzOPozRJK5OvyoooA,1674072031/streaming/kinomenu/324/1/index.m3u8
+#EXTINF:-1 tvg-id="klassika-kino" tvg-name="Классика кино" tvg-logo="https://app.playlistbox.com/icon/Wjm281v9VYqwzx9zJNMREnk3GBgNLKQX.png" group-title="🎬 Кино — IPTVru", Классика кино
+#EXTGRP:Фильмовые
+http://tv.tvip-media.net/klassikakino/tracks-v1a0/time-0.m3u8
+#EXTINF:-1 tvg-name="Novella TV" group-title="🎬 Кино — IPTVru", Novella TV
+#EXTGRP:Фильмовые
+https://mhd116.iptv2022.com/p/prXVPY4lemQXr92z7woCnA,1696280410/streaming/telenovella/324/1/index.m3u8
+#EXTINF:-1 tvg-id="Киносерия" tvg-name="Киносерия" tvg-logo="https://app.playlistbox.com/icon/9GzJ5y6bgn0A4wMgEYoYN1Lr2PjakdQv.png" group-title="🎬 Кино — IPTVru", Киносерия
+#EXTGRP:Фильмовые
+http://31.40.155.227:9595/play/kinoseriya
+#EXTINF:-1 tvg-id="kinokomedia" tvg-name="Кинокомедия" tvg-logo="https://app.playlistbox.com/icon/NmGYXlVJ1Da0RjxXW0ozy8dek2wvP5gW.png" group-title="🎬 Кино — IPTVru", Кинокомедия
+#EXTGRP:Фильмовые
+https://cdn.voka.tv/live/2116.m3u8
+#EXTINF:-1 tvg-id="rodnoe-kino" tvg-name="Родное Кино" tvg-logo="https://app.playlistbox.com/icon/73JdNBAn1Kmr52ZK0eo9qgWpjewz6vyk.png" group-title="🎬 Кино — IPTVru", Родное Кино
+#EXTGRP:Фильмовые
+http://31.148.48.15:80/Rodnoe_kino/index.m3u8?token=test
+#EXTINF:-1 tvg-id="kinouzhas" tvg-name="Киноужас" tvg-logo="https://app.playlistbox.com/icon/N7gAKaznkE1ybVxB82Z0PGQ4d98RpY2O.png" group-title="🎬 Кино — IPTVru", Киноужас
+#EXTGRP:Фильмовые
+https://tbs01-edge11.itdc.ge/kinoujas/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-name="Horror TV" group-title="🎬 Кино — IPTVru", Horror TV
+#EXTGRP:Фильмовые
+https://mhd116.iptv2022.com/p/nXo4-4cBYyi6rQJQ0pSLCw,1696280410/streaming/horror_tv/324/1/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Страх HD" tvg-logo="https://tv-app.ru/images/logo-channel/tv-strakh-hd.png" group-title="🎬 Кино — IPTVru", Страх HD
+#EXTGRP:Фильмовые
+https://hls.goodgame.ru/hls/202127.m3u8
+#EXTINF:-1 tvg-name="Наше любимое HD" tvg-logo="https://app.playlistbox.com/icon/W8yEqmeblB579jowgwoOK3Vvd1QJARY2.png" group-title="🎬 Кино — IPTVru", Наше любимое HD
+#EXTGRP:Фильмовые
+http://ae325328.ucomist.net/iptv/75ZFPEEH79Z2Y4/9062/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Кошмар HD" tvg-logo="https://tv-app.ru/images/logo-channel/tv-koshmar-hd.png" group-title="🎬 Кино — IPTVru", Кошмар HD
+#EXTGRP:Фильмовые
+https://playlist.wasd.tv/live/1697889/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="MediaService Lorenz TV" tvg-logo="https://i.ibb.co/L01G3Lj/EBy-BCZSQ17plk-VBHg-zr0-Ca-E0vl-ZVREajr-DUKVh-Hb-Fw7-T5-SRxovk-R5-Zq-Jf-G5d-Lp-Fff3-WDJQJGian-Zh1lys.jpg" group-title="🎬 Кино — IPTVru", MediaService Lorenz TV
+#EXTGRP:Фильмовые
+http://84.38.180.145:8080/Uhierjfk/index.m3u8
+#EXTINF:-1 tvg-name="IPTVPLAY УЖАСТИК" tvg-logo="https://img.catcast.tv/uploads/30072021/logos/38896-61045dae6ffff.png" group-title="🎬 Кино — IPTVru", IPTVPLAY УЖАСТИК
+#EXTGRP:Фильмовые
+http://213.183.48.110:4040/IPTVPLAYUZHASTIK/video.m3u8?token=KVBNThyzRH7g53
+#EXTINF:-1 tvg-name="IPTVPLAY ФАНТАСТИКА" tvg-logo="https://img.catcast.tv/uploads/30072021/logos/38801-61045ebfe0919.png" group-title="🎬 Кино — IPTVru", IPTVPLAY ФАНТАСТИКА
+#EXTGRP:Фильмовые
+http://213.183.48.110:4040/IPTVPLAYFANTASTIKA/video.m3u8?token=KVBNThyzRH7g53
+#EXTINF:-1 tvg-id="" tvg-name="IPTVPLAY PROMO" tvg-logo="https://img.catcast.tv/uploads/21102022/logos/39161-6352c0c04b9bd.png" group-title="🎬 Кино — IPTVru", IPTVPLAY PROMO
+#EXTGRP:Фильмовые
+https://iptvplay.catcast.tv/content/39161/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="STR TV" tvg-logo="https://ritsatv.ru/files/poster/medium/600612.jpg" group-title="🎬 Кино — IPTVru", STR TV
+#EXTGRP:Фильмовые
+https://strtv.at.ua/hls/index.m3u8
+#EXTINF:-1 tvg-name="PZN TV HD" tvg-logo="https://i.ibb.co/xgMr8yy/IMG-20230322-212116.png" group-title="🎬 Кино — IPTVru", PZN TV HD
+#EXTGRP:Фильмовые
+http://8525ef27.edemist.com/iptv/CRRK2RR5248NTX/16037/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Akudji" tvg-logo="http://mytorrent.ucoz.ua/Onlain_TV/film_tv/Akuji.png" group-title="🎬 Кино — IPTVru", Akudji
+#EXTGRP:Фильмовые
+http://195.9.195.2/hls/5346.m3u8
+#EXTINF:-1 tvg-id="plan-b" tvg-name="Plan_B" tvg-logo="https://i.ibb.co/88Q0tFf/removed-background.png" group-title="🎬 Кино — IPTVru", Plan_B
+#EXTGRP:Фильмовые
+http://31.148.6.4:10236/index.m3u8
+#EXTINF:-1 tvg-id="nashe-novoe-kino" tvg-name="Наше новое кино" tvg-logo="https://app.playlistbox.com/icon/YlRXp9zJO7B0WeZ1aaZ68y35DwQnGrjA.png" group-title="🎬 Кино — IPTVru", Наше новое кино
+#EXTGRP:Фильмовые
+https://cdn.voka.tv/live/75.m3u8
+#EXTINF:-1 tvg-id="rostov-papa" tvg-name="Ростов-папа HD" tvg-logo="https://app.playlistbox.com/icon/LqEygb36eAPXvx4D86xw1B4J20a7VGdn.png" group-title="🎬 Кино — IPTVru", Ростов-папа HD
+#EXTGRP:Фильмовые
+https://rostovpapa.iptv2022.com/playlist.m3u8
+#EXTINF:-1 tvg-id="russkaya-komedia" tvg-name="Комедия" tvg-logo="https://app.playlistbox.com/icon/7gAKaznkE1ybVxBD8yZ0PGQ4d98RpY2O.png" group-title="🎬 Кино — IPTVru", Комедия
+#EXTGRP:Фильмовые
+http://mfe02.cliptv.az/dash/Paramount_Comedy_SDfghsk.ism/playlist.mpd
+#EXTINF:-1 tvg-id="sony-scifi" tvg-name=".sci-fi" tvg-logo="https://app.playlistbox.com/icon/1pBwDQkeR5089Zq3Jkx2yrY7KNbnjLzG.png" group-title="🎬 Кино — IPTVru", .sci-fi
+#EXTGRP:Фильмовые
+http://176.74.80.162:8099/SonySciFi/index.m3u8
+#EXTINF:-1 tvg-id="premialnoe-hd" tvg-name="Премиальное HD" tvg-logo="https://app.playlistbox.com/icon/Yjk07Ev2J56XayZ7W8ZArgRlD9de8NWP.png" group-title="🎬 Кино — IPTVru", Премиальное HD
+#EXTGRP:Фильмовые
+https://stream-msk-05.ott.tricolor.tv/dtv/id602_MSKSG-PVR-1--Premialnoe_HD/03/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI0MTAyNTUwMDYwNTg4MiIsImV4cCI6MTY5MjczNTA3OCwiaHdpZCI6IjA1OTgxOTUwMjliODE3MzIxYTQ2MGE3M2QwNWRjNGY5M2I5ZmM0NjM5OWFlOWRmYzJlZTZiMGUwNDVhZWViYzkiLCJsYXN0X3JlcV9kYXRlIjoxNjkyMTMwMjc4LCJzZXNzaW9uX2lkIjoiOWNmODQ0NGJiOGM3NWI5NGFjNDJiM2JkNGI3ZWMxMzIiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.hUXvl74L08qIrIia8T5RQVD8khzcJt-HW6HB1kR6Shc
+#EXTINF:-1 tvg-id="ostrosiuzhetnoe-hd" tvg-name="Остросюжетное HD" tvg-logo="https://app.playlistbox.com/icon/mLqEygb36eAPXvx481xw1B4J20a7VGdn.png" group-title="🎬 Кино — IPTVru", Остросюжетное HD
+#EXTGRP:Фильмовые
+https://stream-msk-03.ott.tricolor.tv/dtv/id277_MSKSG-PVR-1--Ostrosuzhetnoe/04/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI0MTAyNTUwMDYwNTg4MiIsImV4cCI6MTY5MjczNTA3OCwiaHdpZCI6IjA1OTgxOTUwMjliODE3MzIxYTQ2MGE3M2QwNWRjNGY5M2I5ZmM0NjM5OWFlOWRmYzJlZTZiMGUwNDVhZWViYzkiLCJsYXN0X3JlcV9kYXRlIjoxNjkyMTMwMjc4LCJzZXNzaW9uX2lkIjoiOWNmODQ0NGJiOGM3NWI5NGFjNDJiM2JkNGI3ZWMxMzIiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.hUXvl74L08qIrIia8T5RQVD8khzcJt-HW6HB1kR6Shc
+#EXTINF:-1 tvg-name="Киноклуб" tvg-logo="https://img.catcast.tv/uploads/04062022/banners/39005-629ba53ce1357.png" group-title="🎬 Кино — IPTVru", Киноклуб
+#EXTGRP:Фильмовые
+https://autopilot.catcast.tv/content/39005/index.m3u8
+#EXTINF:-1 tvg-id="pro-lyubov" tvg-name="Про Любовь HD" tvg-logo="https://app.playlistbox.com/icon/NROQV8j3aWyE2vxpdQxwb4Gle19kPLKn.png" group-title="🎬 Кино — IPTVru", Про Любовь HD
+#EXTGRP:Фильмовые
+https://stream-msk-12.ott.tricolor.tv/dtv/id647_MSKSG-PVR-1--Pro_Love_HD/04/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI0MTAyNTUwMDYwNTg4MiIsImV4cCI6MTY5MjczNTA3OCwiaHdpZCI6IjA1OTgxOTUwMjliODE3MzIxYTQ2MGE3M2QwNWRjNGY5M2I5ZmM0NjM5OWFlOWRmYzJlZTZiMGUwNDVhZWViYzkiLCJsYXN0X3JlcV9kYXRlIjoxNjkyMTMwMjc4LCJzZXNzaW9uX2lkIjoiOWNmODQ0NGJiOGM3NWI5NGFjNDJiM2JkNGI3ZWMxMzIiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.hUXvl74L08qIrIia8T5RQVD8khzcJt-HW6HB1kR6Shc
+#EXTINF:-1 tvg-id="amedia1" tvg-name="Amedia 1" group-title="🎬 Кино — IPTVru", Amedia 1 | Auto
+#EXTGRP:Фильмовые
+http://okkotv-live.cdnvideo.ru/channel/A1_HD.m3u8
+#EXTINF:-1 tvg-id="amedia2" tvg-name="Amedia 2" group-title="🎬 Кино — IPTVru", Amedia 2 | Auto
+#EXTGRP:Фильмовые
+http://okkotv-live.cdnvideo.ru/channel/A2_HD.m3u8
+#EXTINF:-1 tvg-id="amedia-premium" tvg-name="Amedia Premium HD" group-title="🎬 Кино — IPTVru", Amedia Premium HD | Auto
+#EXTGRP:Фильмовые
+http://okkotv-live.cdnvideo.ru/channel/dash/amedia_premium_hd/playlist.mpd
+#EXTINF:-1 tvg-id="hollywood" tvg-name="Hollywood" tvg-logo="https://app.playlistbox.com/icon/7WnrJEQpk2Dbj6xj8BZ0eNRPLK49Odlv.png" group-title="🎬 Кино — IPTVru", Hollywood
+#EXTGRP:Фильмовые
+http://mfe01.cliptv.az/dash/Hollywood_SDkhg357.ism/playlist.mpd
+#EXTINF:-1 tvg-name="Hollywood HD" group-title="🎬 Кино — IPTVru", Hollywood HD
+#EXTGRP:Фильмовые
+https://tbs01-edge11.itdc.ge/hollywoodhd/playlist.m3u8
+#EXTINF:-1 tvg-id="mir-seriala" tvg-name="Мир сериала" tvg-logo="https://app.playlistbox.com/icon/NmGYXlVJ1Da0RjxXwvozy8dek2wvP5gW.png" group-title="🎬 Кино — IPTVru", Мир сериала
+#EXTGRP:Фильмовые
+https://tbs01-edge11.itdc.ge/mirseriala/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="tvxxi" tvg-name="TV XXI" tvg-logo="https://app.playlistbox.com/icon/90B7b8PKO54QkGZ6J5ZNEqAYzmrVWyjg.png" group-title="🎬 Кино — IPTVru", TV XXI
+#EXTGRP:Фильмовые
+https://cdn-cache01.voka.tv/live/2018.m3u8
+#EXTINF:-1 tvg-id="tvoyo-tv-hd" tvg-name="Твое ТВ HD" tvg-logo="https://app.playlistbox.com/icon/5YDKwr2BqLzpgZeRDnoVW8J7GyvOXld6.png" group-title="🎬 Кино — IPTVru", Твоё ТВ HD
+#EXTGRP:Фильмовые
+https://tvoetv.space/tvoetv/video.m3u8
+#EXTINF:-1 tvg-id="illuzion-plus" tvg-name="Иллюзион +" tvg-logo="https://app.playlistbox.com/icon/d1pBwDQkeR5089ZqJBo2yrY7KNbnjLzG.png" group-title="🎬 Кино — IPTVru", Иллюзион +
+#EXTGRP:Фильмовые
+https://tbs01-edge11.itdc.ge/illuzionplus/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="russky-bestseller" tvg-name="Русский Бестселлер" tvg-logo="https://app.playlistbox.com/icon/d1pBwDQkeR5089Zq4OM2yrY7KNbnjLzG.png" group-title="🎬 Кино — IPTVru", Русский Бестселлер
+#EXTGRP:Фильмовые
+http://31.148.48.15:80/Russkiy_Bestseller/index.m3u8?token=test
+#EXTINF:-1 tvg-id="muzhskoe-kino" tvg-name="Мужское Кино" tvg-logo="https://app.playlistbox.com/icon/2q94OaJj6rD5gYx80Yx1ELBXGWRzPQ0A.png" group-title="🎬 Кино — IPTVru", Мужское Кино
+#EXTGRP:Фильмовые
+http://mfe02.cliptv.az/dash/Mujskoye_Kino_SDpoiu876.ism/playlist.mpd
+#EXTINF:-1 tvg-id="muzhskoe-kino" tvg-name="Мужское Кино HD" tvg-logo="https://app.playlistbox.com/icon/2q94OaJj6rD5gYx80Yx1ELBXGWRzPQ0A.png" group-title="🎬 Кино — IPTVru", Мужское Кино HD
+#EXTGRP:Фильмовые
+http://45.144.31.195:8022/playlist.m3u8
+#EXTINF:-1 tvg-id="kinosat" tvg-name="Киносат" tvg-logo="https://app.playlistbox.com/icon/PBn6p4Ke1N5rV8ZWgdZDl0bAWz7dvkJR.png" group-title="🎬 Кино — IPTVru", Киносат
+#EXTGRP:Фильмовые
+https://ucdn.beetv.kz/btv/live/hls/000003871.m3u8
+#EXTINF:-1 tvg-id="kinosezon" tvg-name="Киносезон" tvg-logo="https://app.playlistbox.com/icon/aNGL5kdnv361goa7wdMXVmPjYb7BWK4E.png" group-title="🎬 Кино — IPTVru", Киносезон
+#EXTGRP:Фильмовые
+http://cdn-lb.iptv2022.com/p/4UgQj2YCDFs9_TAa-5JE4w,1682616396/streaming/kinosezon/324/1/index.m3u8
+#EXTINF:-1 tvg-id="kinoliving" tvg-name="Kinoliving" tvg-logo="https://app.playlistbox.com/icon/aNGL5kdnv361goabROxXVmPjYb7BWK4E.png" group-title="🎬 Кино — IPTVru", Kinoliving
+#EXTGRP:Фильмовые
+http://95.67.12.89:9089/
+#EXTINF:-1 tvg-id="sovkino" tvg-name="Советское кино" tvg-logo="https://app.playlistbox.com/icon/eYB3LgjD7G8WdoDDV9oAXpwKq5mPJvV9.png" group-title="🎬 Кино — IPTVru", Советское кино
+#EXTGRP:Фильмовые
+https://stream-msk-14.ott.tricolor.tv/dtv/id592_MSKSG-PVR-1--Serial/04/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI0MTAyNTUwMDYwNTg4MiIsImV4cCI6MTY5MjczNTA3OCwiaHdpZCI6IjA1OTgxOTUwMjliODE3MzIxYTQ2MGE3M2QwNWRjNGY5M2I5ZmM0NjM5OWFlOWRmYzJlZTZiMGUwNDVhZWViYzkiLCJsYXN0X3JlcV9kYXRlIjoxNjkyMTMwMjc4LCJzZXNzaW9uX2lkIjoiOWNmODQ0NGJiOGM3NWI5NGFjNDJiM2JkNGI3ZWMxMzIiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.hUXvl74L08qIrIia8T5RQVD8khzcJt-HW6HB1kR6Shc
+#EXTINF:-1 tvg-id="mosfilm" tvg-name="Мосфильм. Золотая коллекция" tvg-logo="https://app.playlistbox.com/icon/0K8XYmkqA6jOWBxPayMDE1bQl3R4Gyan.png" group-title="🎬 Кино — IPTVru", Мосфильм. Золотая коллекция
+#EXTGRP:Фильмовые
+https://stream-msk-05.ott.tricolor.tv/dtv/id711_MSKSG-PVR-1--Mosfilm_HD/03/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI0MTAyNTUwMDYwNTg4MiIsImV4cCI6MTY5MjczNTA3OCwiaHdpZCI6IjA1OTgxOTUwMjliODE3MzIxYTQ2MGE3M2QwNWRjNGY5M2I5ZmM0NjM5OWFlOWRmYzJlZTZiMGUwNDVhZWViYzkiLCJsYXN0X3JlcV9kYXRlIjoxNjkyMTMwMjc4LCJzZXNzaW9uX2lkIjoiOWNmODQ0NGJiOGM3NWI5NGFjNDJiM2JkNGI3ZWMxMzIiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.hUXvl74L08qIrIia8T5RQVD8khzcJt-HW6HB1kR6Shc
+#EXTINF:-1 tvg-id="kino1int-tviksel" tvg-name="Кино 1" tvg-logo="https://app.playlistbox.com/icon/82YEm9Vw51D0poVpBnMNr4jQPOGd7KJb.png" group-title="🎬 Кино — IPTVru", Кино 1
+#EXTGRP:Фильмовые
+http://kino-1.catcast.tv/content/38617/index.m3u8
+#EXTINF:-1 tvg-id="amedia-hit" tvg-name="Amedia Hit" group-title="🎬 Кино — IPTVru", Amedia Hit | Auto
+#EXTGRP:Фильмовые
+http://okkotv-live.cdnvideo.ru/channel/Amedia_Hit_HD.m3u8
+#EXTINF:-1 tvg-id="start-air" tvg-name="START Air HD" group-title="🎬 Кино — IPTVru", START Air HD | Auto
+#EXTGRP:Фильмовые
+https://okkotv-live.cdnvideo.ru/channel/START_Air_HD.m3u8
+#EXTINF:-1 tvg-id="start-world" tvg-name="START World HD" group-title="🎬 Кино — IPTVru", START World HD | Auto
+#EXTGRP:Фильмовые
+https://okkotv-live.cdnvideo.ru/channel/START_World_HD.m3u8
+#EXTINF:-1 tvg-id="tv1000" tvg-name="Viju TV1000 HD" tvg-logo="https://app.playlistbox.com/icon/8yEqmeblB579jowdgExOK3Vvd1QJARY2.png" group-title="🎬 Кино — IPTVru", Viju TV1000 HD
+#EXTGRP:Фильмовые
+http://bl.uma.media/live/485542/HLS/2703360_3/2/1/playlist.m3u8
+#EXTINF:-1 tvg-id="tv1000-russkoe-kino" tvg-name="TV1000 Русское кино" tvg-logo="https://app.playlistbox.com/icon/YgKnX27GlDPdkZGypPxV6AOrqyjw9z1W.png" group-title="🎬 Кино — IPTVru", TV1000 Русское кино
+#EXTGRP:Фильмовые
+https://bl.uma.media/live/485543/HLS/4614144_3/2/1/playlist.m3u8
+#EXTINF:-1 tvg-id="tv1000-action" tvg-name="TV1000 Action" tvg-logo="https://app.playlistbox.com/icon/3JdNBAn1Kmr52ZKKO9Z9qgWpjewz6vyk.png" group-title="🎬 Кино — IPTVru", TV1000 Action
+#EXTGRP:Фильмовые
+https://bl.uma.media/live/485541/HLS/4614144_3/2/1/playlist.m3u8
+#EXTINF:-1 tvg-id="russky-roman" tvg-name="Русский роман HD" tvg-logo="https://app.playlistbox.com/icon/PBn6p4Ke1N5rV8ZWBmMDl0bAWz7dvkJR.png" group-title="🎬 Кино — IPTVru", Русский роман HD
+#EXTGRP:Фильмовые
+https://stream-msk-05.ott.tricolor.tv/dtv/id818_MSKSG-PVR-1--Ruskiy_roman_HD/03/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI0MTAyNTUwMDYwNTg4MiIsImV4cCI6MTY5MjczNTA3OCwiaHdpZCI6IjA1OTgxOTUwMjliODE3MzIxYTQ2MGE3M2QwNWRjNGY5M2I5ZmM0NjM5OWFlOWRmYzJlZTZiMGUwNDVhZWViYzkiLCJsYXN0X3JlcV9kYXRlIjoxNjkyMTMwMjc4LCJzZXNzaW9uX2lkIjoiOWNmODQ0NGJiOGM3NWI5NGFjNDJiM2JkNGI3ZWMxMzIiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.hUXvl74L08qIrIia8T5RQVD8khzcJt-HW6HB1kR6Shc
+#EXTINF:-1 tvg-id="russky-detektiv" tvg-name="Русский детектив" tvg-logo="https://app.playlistbox.com/icon/yX2d9PpDYbRjeqxRRzxn5k71JNgAKrml.png" group-title="🎬 Кино — IPTVru", Русский детектив
+#EXTGRP:Фильмовые
+http://45.144.31.195:8010/playlist.m3u8
+#EXTINF:-1 tvg-id="domkino-premium" tvg-name="Дом Кино Премиум HD" tvg-logo="https://app.playlistbox.com/icon/r1VewAOEpa7GKmZkWbZQzj3nX6k098Rl.png" group-title="🎬 Кино — IPTVru", Дом Кино Премиум HD
+#EXTGRP:Фильмовые
+http://31.148.48.15:80/Dom_Kino_Premium_HD/index.m3u8?token=test
+#EXTINF:-1 tvg-id="dorama" tvg-name="Дорама HD" tvg-logo="https://app.playlistbox.com/icon/90B7b8PKO54QkGZ6ebMNEqAYzmrVWyjg.png" group-title="🎬 Кино — IPTVru", Дорама HD
+#EXTGRP:Фильмовые
+http://91.197.104.34:8080/Dorama/video.m3u8
+#EXTINF:-1 tvg-id="kino-tv" tvg-name="Кино ТВ" tvg-logo="https://app.playlistbox.com/icon/mLqEygb36eAPXvx4Xqxw1B4J20a7VGdn.png" group-title="🎬 Кино — IPTVru", Кино ТВ
+#EXTGRP:Фильмовые
+http://31.148.48.15:80/Kino_TV/index.m3u8?token=test
+#EXTINF:-1 tvg-id="kino-tv" tvg-name="Кино ТВ HD" tvg-logo="https://app.playlistbox.com/icon/mLqEygb36eAPXvx4Xqxw1B4J20a7VGdn.png" group-title="🎬 Кино — IPTVru", Кино ТВ HD
+#EXTGRP:Фильмовые
+http://31.148.48.15:80/Kino_TV_HD/index.m3u8?token=test
+#EXTINF:-1 tvg-id="kineko" tvg-name="Кинеко" group-title="🎬 Кино — IPTVru", Кинеко | Auto
+#EXTGRP:Фильмовые
+https://okkotv-live.cdnvideo.ru/channel/Fox_HD.m3u8
+#EXTINF:-1 tvg-id="sapfir" tvg-name="Сапфир HD" tvg-logo="https://www.profintel.ru/uploads/images/1664539709444.png" group-title="🎬 Кино — IPTVru", Сапфир HD | Auto
+#EXTGRP:Фильмовые
+https://okkotv-live.cdnvideo.ru/channel/Fox_Life_HD.m3u8
+#EXTINF:-1 tvg-id="fox" tvg-name="Fox HD" tvg-logo="https://app.playlistbox.com/icon/eWjm281v9VYqwzx92VMREnk3GBgNLKQX.png" group-title="🎬 Кино — IPTVru", Fox HD
+#EXTGRP:Фильмовые
+https://livetv.mylifeisgood.net.ru/channels/29a579b5d4f87bcf39d44495caafd336.m3u8
+#EXTINF:-1 tvg-id="backustv" tvg-name="BACKUS TV" tvg-logo="https://app.playlistbox.com/icon/eYB3LgjD7G8WdoDYRmxAXpwKq5mPJvV9.png" group-title="🎬 Кино — IPTVru", BACKUS TV
+#EXTGRP:Фильмовые
+https://stream.backustv.ru/live/btv/index.m3u8
+#EXTINF:-1 tvg-id="backustv-horror" tvg-name="BACKUSTV Страшное HD" tvg-logo="https://app.playlistbox.com/icon/bPpzO3N2aBrqlovQeBZy1vm7j4wQWYnR.png" group-title="🎬 Кино — IPTVru", BACKUSTV Страшное HD
+#EXTGRP:Фильмовые
+https://stream.backustv.ru/content/39864/index.m3u8
+#EXTINF:-1 tvg-id="zee-tv" tvg-name="Индия" group-title="🎬 Кино — IPTVru", Индия
+#EXTGRP:Фильмовые
+https://tbs01-edge11.itdc.ge/zeetv/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="cinema-ru" tvg-name="Cinema" tvg-logo="https://app.playlistbox.com/icon/aqLQeVBN6481ymxnv0xJ9XldROAzkg75.png" group-title="🎬 Кино — IPTVru", Cinema
+#EXTGRP:Фильмовые
+http://176.74.80.162:8099/Cinema/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Cinema Classic" tvg-logo="https://i.pinimg.com/originals/57/8d/5a/578d5a58d29d83bc901c37007af0903e.png" group-title="🎬 Кино — IPTVru", Cinema Classic
+#EXTGRP:Фильмовые
+http://api.alpaca.t62a.com/hls/9114/stream0.m3u8
+#EXTINF:-1 tvg-id="vip-serial" tvg-name="VIP Serial HD" group-title="🎬 Кино — IPTVru", VIP Serial HD | Auto
+#EXTGRP:Фильмовые
+https://okkotv-live.cdnvideo.ru/channel/VIP_Serial_HD.m3u8
+#EXTINF:-1 tvg-id="vip-comedy" tvg-name="VIP Comedy" group-title="🎬 Кино — IPTVru", VIP Comedy | Auto
+#EXTGRP:Фильмовые
+https://okkotv-live.cdnvideo.ru/channel/VIP_Comedy_HD.m3u8
+#EXTINF:-1 tvg-id="vip-megahit" tvg-name="VIP Megahit" group-title="🎬 Кино — IPTVru", VIP Megahit | Auto
+#EXTGRP:Фильмовые
+https://okkotv-live.cdnvideo.ru/channel/VIP_Megahit_HD.m3u8
+#EXTINF:-1 tvg-id="vip-premiere" tvg-name="VIP Premiere" tvg-logo="https://app.playlistbox.com/icon/nWBRJkX1bvDqj5xzL8Z4KLPzglr60QA7.png" group-title="🎬 Кино — IPTVru", VIP Premiere
+#EXTGRP:Фильмовые
+https://bl.uma.media/live/485536/HLS/4614144_3/2/1/playlist.m3u8
+#EXTINF:-1 tvg-id="khit-hd" tvg-name="Хит HD" tvg-logo="https://app.playlistbox.com/icon/N7gAKaznkE1ybVxB4RZ0PGQ4d98RpY2O.png" group-title="🎬 Кино — IPTVru", Хит HD
+#EXTGRP:Фильмовые
+http://89.104.114.32:8080/hit_hd/mono.m3u8?token=DWEvjhKS3G
+#EXTINF:-1 tvg-id="blokbaster-hd" tvg-name="Блокбастер HD" tvg-logo="https://app.playlistbox.com/icon/NmGYXlVJ1Da0RjxXgdozy8dek2wvP5gW.png" group-title="🎬 Кино — IPTVru", Блокбастер HD
+#EXTGRP:Фильмовые
+http://89.104.114.32:8080/blokbaster_hd/mono.m3u8?token=DWEvjhKS3G
+#EXTINF:-1 tvg-id="kinopokaz" tvg-name="Кинопоказ HD" tvg-logo="https://app.playlistbox.com/icon/D6ga80m54j7eJAxNjAxYOLbBln3EQNrP.png" group-title="🎬 Кино — IPTVru", Кинопоказ HD
+#EXTGRP:Фильмовые
+https://stream-msk-12.ott.tricolor.tv/dtv/id652_MSKSG-PVR-1--Kinopokaz_HD/04/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI0MTAyNTUwMDYwNTg4MiIsImV4cCI6MTY5MjczNTA3OCwiaHdpZCI6IjA1OTgxOTUwMjliODE3MzIxYTQ2MGE3M2QwNWRjNGY5M2I5ZmM0NjM5OWFlOWRmYzJlZTZiMGUwNDVhZWViYzkiLCJsYXN0X3JlcV9kYXRlIjoxNjkyMTMwMjc4LCJzZXNzaW9uX2lkIjoiOWNmODQ0NGJiOGM3NWI5NGFjNDJiM2JkNGI3ZWMxMzIiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.hUXvl74L08qIrIia8T5RQVD8khzcJt-HW6HB1kR6Shc
+#EXTINF:-1 tvg-id="nash-kinopokaz" tvg-name="Наш Кинопоказ HD" tvg-logo="https://app.playlistbox.com/icon/byYJGdpa7X3k5mZdmKorv4jR21qgEADK.png" group-title="🎬 Кино — IPTVru", Наш Кинопоказ HD
+#EXTGRP:Фильмовые
+https://stream-msk-14.ott.tricolor.tv/dtv/id646_MSKSG-PVR-1--Nash_kinopokaz_HD/04/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI0MTAyNTUwMDYwNTg4MiIsImV4cCI6MTY5MjczNTA3OCwiaHdpZCI6IjA1OTgxOTUwMjliODE3MzIxYTQ2MGE3M2QwNWRjNGY5M2I5ZmM0NjM5OWFlOWRmYzJlZTZiMGUwNDVhZWViYzkiLCJsYXN0X3JlcV9kYXRlIjoxNjkyMTMwMjc4LCJzZXNzaW9uX2lkIjoiOWNmODQ0NGJiOGM3NWI5NGFjNDJiM2JkNGI3ZWMxMzIiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.hUXvl74L08qIrIia8T5RQVD8khzcJt-HW6HB1kR6Shc
+#EXTINF:-1 tvg-id="nashe-muzhskoe" tvg-name="Наше Мужское HD" tvg-logo="https://app.playlistbox.com/icon/Blgyq19r83p50mxYvPMVkQXvADRObGP7.png" group-title="🎬 Кино — IPTVru", Наше Мужское HD
+#EXTGRP:Фильмовые
+https://stream-msk-07.ott.tricolor.tv/dtv/id643_MSKSG-PVR-1--Nashe_Muzhskoe_HD/04/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI0ODAyNTUwMTg5MTQ4NSIsImV4cCI6MTY5NjIyNzQyMCwiaHdpZCI6IjQ1OWQ2OGRkYjYxN2I0NjExYWYzZTMwZWU3ZDVkY2RmNTExOGY5N2MwYzMxYzk1MTNhYTY1ZDMxODAxZDc2ZDIiLCJsYXN0X3JlcV9kYXRlIjoxNjk1NjIyNjIwLCJzZXNzaW9uX2lkIjoiM2Q2NzFkMmVmYmQ1ZGY0YWQ3ZWRkZTA4MGQ4NzM3YzMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.orCUR2fFIAnSFbAzSGCGBGl4hGd8ZictOYyfNr_C084
+#EXTINF:-1 tvg-id="kamedi" tvg-name="Камеди HD" tvg-logo="https://app.playlistbox.com/icon/nV5EYdPgA0beWmo205Ml2Qpvy9L6KJa3.png" group-title="🎬 Кино — IPTVru", Камеди HD
+#EXTGRP:Фильмовые
+http://89.104.114.32:8080/kamedi_hd/mono.m3u8?token=DWEvjhKS3G
+#EXTINF:-1 tvg-id="nashe-lubimoe-hd" tvg-name="Любимое HD" tvg-logo="https://app.playlistbox.com/icon/bPpzO3N2aBrqlov27doy1vm7j4wQWYnR.png" group-title="🎬 Кино — IPTVru", Любимое HD
+#EXTGRP:Фильмовые
+https://stream-msk-05.ott.tricolor.tv/dtv/id601_MSKSG-PVR-1--Lubimoe_HD/04/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI0MTAyNTUwMDYwNTg4MiIsImV4cCI6MTY5MjczNTA3OCwiaHdpZCI6IjA1OTgxOTUwMjliODE3MzIxYTQ2MGE3M2QwNWRjNGY5M2I5ZmM0NjM5OWFlOWRmYzJlZTZiMGUwNDVhZWViYzkiLCJsYXN0X3JlcV9kYXRlIjoxNjkyMTMwMjc4LCJzZXNzaW9uX2lkIjoiOWNmODQ0NGJiOGM3NWI5NGFjNDJiM2JkNGI3ZWMxMzIiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.hUXvl74L08qIrIia8T5RQVD8khzcJt-HW6HB1kR6Shc
+#EXTINF:-1 tvg-id="kinojam1" tvg-name="Kinojam 1 HD" tvg-logo="https://app.playlistbox.com/icon/Wjm281v9VYqwzx9zkvMREnk3GBgNLKQX.png" group-title="🎬 Кино — IPTVru", Kinojam 1 HD
+#EXTGRP:Фильмовые
+https://live-mirror-07.ott.tricolor.tv/dtv/id860_MSKSG-PVR-1--Kinojam_1/03/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI0MTAyNTUwMDYwNTg4MiIsImV4cCI6MTY5MjczNTA3OCwiaHdpZCI6IjA1OTgxOTUwMjliODE3MzIxYTQ2MGE3M2QwNWRjNGY5M2I5ZmM0NjM5OWFlOWRmYzJlZTZiMGUwNDVhZWViYzkiLCJsYXN0X3JlcV9kYXRlIjoxNjkyMTMwMjc4LCJzZXNzaW9uX2lkIjoiOWNmODQ0NGJiOGM3NWI5NGFjNDJiM2JkNGI3ZWMxMzIiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.hUXvl74L08qIrIia8T5RQVD8khzcJt-HW6HB1kR6Shc
+#EXTINF:-1 tvg-id="kinojam2" tvg-name="Kinojam 2 HD" tvg-logo="https://app.playlistbox.com/icon/mrKve0kgRq96yxLv4qZQjNld35WLBJ1w.png" group-title="🎬 Кино — IPTVru", Kinojam 2 HD
+#EXTGRP:Фильмовые
+https://live-mirror-12.ott.tricolor.tv/dtv/id861_MSKSG-PVR-1--Kinojam_2/03/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI0MTAyNTUwMDYwNTg4MiIsImV4cCI6MTY5MjczNTA3OCwiaHdpZCI6IjA1OTgxOTUwMjliODE3MzIxYTQ2MGE3M2QwNWRjNGY5M2I5ZmM0NjM5OWFlOWRmYzJlZTZiMGUwNDVhZWViYzkiLCJsYXN0X3JlcV9kYXRlIjoxNjkyMTMwMjc4LCJzZXNzaW9uX2lkIjoiOWNmODQ0NGJiOGM3NWI5NGFjNDJiM2JkNGI3ZWMxMzIiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.hUXvl74L08qIrIia8T5RQVD8khzcJt-HW6HB1kR6Shc
+#EXTINF:-1 tvg-id="dushevnoe-hd" tvg-name="Душевное кино HD" tvg-logo="https://app.playlistbox.com/icon/a2dV6vG79n1geMrv9aMQ3EDLAN4b5ryw.png" group-title="🎬 Кино — IPTVru", Душевное кино HD
+#EXTGRP:Фильмовые
+https://stream-msk-06.ott.tricolor.tv/dtv/id395_MSKSG-PVR-1--HD_Nash_Kinoroman/04/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI0MTAyNTUwMDYwNTg4MiIsImV4cCI6MTY5MjczNTA3OCwiaHdpZCI6IjA1OTgxOTUwMjliODE3MzIxYTQ2MGE3M2QwNWRjNGY5M2I5ZmM0NjM5OWFlOWRmYzJlZTZiMGUwNDVhZWViYzkiLCJsYXN0X3JlcV9kYXRlIjoxNjkyMTMwMjc4LCJzZXNzaW9uX2lkIjoiOWNmODQ0NGJiOGM3NWI5NGFjNDJiM2JkNGI3ZWMxMzIiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.hUXvl74L08qIrIia8T5RQVD8khzcJt-HW6HB1kR6Shc
+#EXTINF:-1 tvg-id="trashtv" tvg-name="Trash HD" tvg-logo="https://app.playlistbox.com/icon/9GzJ5y6bgn0A4wMgO6MYN1Lr2PjakdQv.png" group-title="🎬 Кино — IPTVru", Trash HD
+#EXTGRP:Фильмовые
+https://livetv.mylifeisgood.net.ru/channels/trash.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Видеокассета HD" tvg-logo="https://sezon.tv/wp-content/uploads/2021/08/vhs.jpg" group-title="🎬 Кино — IPTVru", Видеокассета HD
+#EXTGRP:Фильмовые
+https://v2.catcast.tv/content/37925/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Видеосалон HD" tvg-logo="https://tv2free.ru/sites/default/files/styles/medium/public/tv-logo/tv-videokasseta-vhs.jpg?itok=GDqcPKIs" group-title="🎬 Кино — IPTVru", Видеосалон HD
+#EXTGRP:Фильмовые
+https://hls.goodgame.ru/hls/175764.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="VHS Classic HD" tvg-logo="https://vhs-videoprokat.ru/wp-content/uploads/2020/04/unnamed-2.jpg" group-title="🎬 Кино — IPTVru", VHS Classic HD
+#EXTGRP:Фильмовые
+https://hls.goodgame.ru/hls/198105.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="VHS TV 2" tvg-logo="https://vhs-videoprokat.ru/wp-content/uploads/2020/04/unnamed-2.jpg" group-title="🎬 Кино — IPTVru", VHS TV 2
+#EXTGRP:Фильмовые
+https://autopilot.catcast.tv/content/41530/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="FILM TV" tvg-logo="https://w7.pngwing.com/pngs/991/347/png-transparent-cinema-clapperboard-film-computer-icons-cine-miscellaneous-angle-text-thumbnail.png" group-title="🎬 Кино — IPTVru", FILM TV
+#EXTGRP:Фильмовые
+https://hls.goodgame.ru/hls/163253.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="TDM TV - FMC" tvg-logo="https://logosave.com/images/large/2/Yamaha-TDM-logo.png" group-title="🎬 Кино — IPTVru", TDM TV - FMC
+#EXTGRP:Фильмовые
+https://hls.goodgame.ru/hls/187741.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="TDM TV - Series" tvg-logo="https://logosave.com/images/large/2/Yamaha-TDM-logo.png" group-title="🎬 Кино — IPTVru", TDM TV - Series
+#EXTGRP:Фильмовые
+https://hls.goodgame.ru/hls/186021.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="TDM TV - WWW" tvg-logo="https://logosave.com/images/large/2/Yamaha-TDM-logo.png" group-title="🎬 Кино — IPTVru", TDM TV - WWW
+#EXTGRP:Фильмовые
+https://hls.goodgame.ru/hls/192005.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Sever TV Kino HD" tvg-logo="https://ritsatv.ru/files/poster/medium/700801.png" group-title="🎬 Кино — IPTVru", Sever TV Kino HD
+#EXTGRP:Фильмовые
+https://hls.goodgame.ru/hls/146065.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Фантастика HD" tvg-logo="https://static.goodgame.ru/files/avatars/av_1436027_vOPJ.jpg" group-title="🎬 Кино — IPTVru", Фантастика HD
+#EXTGRP:Фильмовые
+https://hls.goodgame.ru/hls/187241.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="SCR TV HD" tvg-logo="https://downkindly.com/file/images/6d22eIxqa1DA6s_s8sBZArR7qpN0YAHwr3qIn70geF8Xwpe81Xw_I29teLF4mKNp-w.jpg" group-title="🎬 Кино — IPTVru", SCR TV HD
+#EXTGRP:Фильмовые
+https://hls.goodgame.ru/hls/61358.m3u8
+#EXTINF:-1 tvg-name="Малдер Всё тв" tvg-logo="https://img.catcast.tv/uploads/14032023/logos/43064-641038e5eb29e.png" group-title="🎬 Кино — IPTVru", Малдер Всё тв
+#EXTGRP:Фильмовые
+https://cdn.wasd.tv/live/1378341/index.m3u8
+#EXTINF:-1 tvg-name="Малдер тв STRAH" tvg-logo="https://img.catcast.tv/uploads/17042023/logos/42405-643d78dc718cc.png" group-title="🎬 Кино — IPTVru", Малдер тв STRAH
+#EXTGRP:Фильмовые
+https://cdn.wasd.tv/live/1697889/index.m3u8
+#EXTINF:-1 tvg-name="Malder TV Premiere" tvg-logo="https://img.catcast.tv/uploads/01052023/logos/9620-644f9cdfa3949.png" group-title="🎬 Кино — IPTVru", Malder TV Premiere
+#EXTGRP:Фильмовые
+https://autopilot.catcast.tv/content/43282/index.m3u8
+#EXTINF:-1 tvg-id="feniks-plus-kino" tvg-name="Феникс плюс Кино" group-title="🎬 Кино — IPTVru", Феникс плюс Кино | Auto
+#EXTGRP:Фильмовые
+http://okkotv-live.cdnvideo.ru/channel/Phoenix_HD.m3u8
+#EXTINF:-1 tvg-id="bollywood-hd" tvg-name="Bollywood HD" tvg-logo="https://app.playlistbox.com/icon/ma2dV6vG79n1geMrQexQ3EDLAN4b5ryw.png" group-title="🎬 Кино — IPTVru", Bollywood HD
+#EXTGRP:Фильмовые
+https://moobl.ru/iptv/Bollywood_hd.m3u8
+#EXTINF:-1 tvg-id="star-family" tvg-name="Star Family" group-title="🎬 Кино — IPTVru", Star Family | Auto
+#EXTGRP:Фильмовые
+https://okkotv-live.cdnvideo.ru/channel/Star_Family_HD.m3u8
+#EXTINF:-1 tvg-id="fightbox-hd" tvg-name="Filmbox" tvg-logo="https://app.playlistbox.com/icon/Gl5gOW7dpJq9LRZAB5oEkNQX2Bn6V1bA.png" group-title="🎬 Кино — IPTVru", Filmbox
+#EXTGRP:Фильмовые
+http://94.230.240.17:8080/film_box/index.m3u8
+#EXTINF:-1 tvg-id="filmbox-arthouse" tvg-name="Filmbox ArtHouse" tvg-logo="https://app.playlistbox.com/icon/D6ga80m54j7eJAxNAjoYOLbBln3EQNrP.png" group-title="🎬 Кино — IPTVru", Filmbox ArtHouse
+#EXTGRP:Фильмовые
+https://tbs01-edge11.itdc.ge/filmboxarthouse/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="filmzone" tvg-name="ATV Filmzone" tvg-logo="https://app.playlistbox.com/icon/0B7b8PKO54QkGZ6p31xNEqAYzmrVWyjg.png" group-title="🎬 Кино — IPTVru", ATV Filmzone
+#EXTGRP:Фильмовые
+http://45.159.74.13:80/Filmzone/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="bcu-sssr" tvg-name="BCU СССР HD" tvg-logo="https://app.playlistbox.com/icon/q94OaJj6rD5gYx807Kx1ELBXGWRzPQ0A.png" group-title="🎬 Кино — IPTVru", BCU СССР HD
+#EXTGRP:Фильмовые
+http://217.107.34.114:8006/playlist.m3u8
+#EXTINF:-1 catchup-days="0" tvg-name="BCU Action HD" tvg-logo="https://app.playlistbox.com/icon/LqEygb36eAPXvx4V9yZw1B4J20a7VGdn.png" group-title="🎬 Кино — IPTVru", BCU Action HD
+#EXTGRP:Фильмовые
+http://ru02.spr24.net/20810/index.m3u8?token=Ti8qDtheX2PUkt
+#EXTINF:-1 catchup-days="0" tvg-name="BCU Catastrophe HD" tvg-logo="https://app.playlistbox.com/icon/Yw9lbPDOG1VRKZ5aLKZe8pm3LXjzgkQ2.png" group-title="🎬 Кино — IPTVru", BCU Catastrophe HD
+#EXTGRP:Фильмовые
+http://ru02.spr24.net/20811/index.m3u8?token=Ti8qDtheX2PUkt
+#EXTINF:-1 catchup-days="0" tvg-name="BCU Cinema + HD" group-title="🎬 Кино — IPTVru", BCU Cinema + HD
+#EXTGRP:Фильмовые
+http://ru02.spr24.net/20832/index.m3u8?token=Ti8qDtheX2PUkt
+#EXTINF:-1 catchup-days="0" tvg-name="BCU Cinema HD" tvg-logo="https://app.playlistbox.com/icon/aNGL5kdnv361goa7zWMXVmPjYb7BWK4E.png" group-title="🎬 Кино — IPTVru", BCU Cinema HD
+#EXTGRP:Фильмовые
+http://ru02.spr24.net/20812/index.m3u8?token=Ti8qDtheX2PUkt
+#EXTINF:-1 catchup-days="0" tvg-name="BCU Comedy HD" tvg-logo="https://app.playlistbox.com/icon/mrKve0kgRq96yxLrzWZQjNld35WLBJ1w.png" group-title="🎬 Кино — IPTVru", BCU Comedy HD
+#EXTGRP:Фильмовые
+http://ru02.spr24.net/20813/index.m3u8?token=Ti8qDtheX2PUkt
+#EXTINF:-1 catchup-days="0" tvg-name="BCU Cosmo HD" tvg-logo="https://app.playlistbox.com/icon/5YDKwr2BqLzpgZeBKqoVW8J7GyvOXld6.png" group-title="🎬 Кино — IPTVru", BCU Cosmo HD
+#EXTGRP:Фильмовые
+http://ru02.spr24.net/20845/index.m3u8?token=Ti8qDtheX2PUkt
+#EXTINF:-1 catchup-days="0" tvg-name="BCU Criminal HD" tvg-logo="https://app.playlistbox.com/icon/82YEm9Vw51D0poV4RnMNr4jQPOGd7KJb.png" group-title="🎬 Кино — IPTVru", BCU Criminal HD
+#EXTGRP:Фильмовые
+http://ru02.spr24.net/20837/index.m3u8?token=Ti8qDtheX2PUkt
+#EXTINF:-1 catchup-days="0" tvg-name="BCU Fantastic HD" tvg-logo="https://app.playlistbox.com/icon/82YEm9Vw51D0poVQwQZNr4jQPOGd7KJb.png" group-title="🎬 Кино — IPTVru", BCU Fantastic HD
+#EXTGRP:Фильмовые
+http://ru02.spr24.net/20814/index.m3u8?token=Ti8qDtheX2PUkt
+#EXTINF:-1 catchup-days="0" tvg-name="BCU FilMystic HD" tvg-logo="https://app.playlistbox.com/icon/WBRJkX1bvDqj5xzGJKM4KLPzglr60QA7.png" group-title="🎬 Кино — IPTVru", BCU FilMystic HD
+#EXTGRP:Фильмовые
+http://ru02.spr24.net/20815/index.m3u8?token=Ti8qDtheX2PUkt
+#EXTINF:-1 catchup-days="0" tvg-name="BCU History HD" tvg-logo="https://app.playlistbox.com/icon/jk07Ev2J56XayZ7pzLoArgRlD9de8NWP.png" group-title="🎬 Кино — IPTVru", BCU History HD
+#EXTGRP:Фильмовые
+http://ru02.spr24.net/20816/index.m3u8?token=Ti8qDtheX2PUkt
+#EXTINF:-1 catchup-days="0" tvg-name="BCU Kids 4K" tvg-logo="https://app.playlistbox.com/icon/ROQV8j3aWyE2vxpNkGZwb4Gle19kPLKn.png" group-title="🎬 Кино — IPTVru", BCU Kids 4K
+#EXTGRP:Фильмовые
+http://ru02.spr24.net/20850/index.m3u8?token=Ti8qDtheX2PUkt
+#EXTINF:-1 catchup-days="0" tvg-name="BCU Kids HD" tvg-logo="https://app.playlistbox.com/icon/ROQV8j3aWyE2vxpNkGZwb4Gle19kPLKn.png" group-title="🎬 Кино — IPTVru", BCU Kids HD
+#EXTGRP:Фильмовые
+http://ru02.spr24.net/20827/index.m3u8?token=Ti8qDtheX2PUkt
+#EXTINF:-1 catchup-days="0" tvg-name="BCU Kids+ HD" tvg-logo="https://app.playlistbox.com/icon/l64rgEeNLQpPAxOaORZ7Yav3GnwkqmBz.png" group-title="🎬 Кино — IPTVru", BCU Kids+ HD
+#EXTGRP:Фильмовые
+http://ru02.spr24.net/20834/index.m3u8?token=Ti8qDtheX2PUkt
+#EXTINF:-1 catchup-days="0" tvg-name="BCU Kinorating HD" tvg-logo="https://app.playlistbox.com/icon/GzJ5y6bgn0A4wMgBX2xYN1Lr2PjakdQv.png" group-title="🎬 Кино — IPTVru", BCU Kinorating HD
+#EXTGRP:Фильмовые
+http://ru02.spr24.net/20817/index.m3u8?token=Ti8qDtheX2PUkt
+#EXTINF:-1 catchup-days="0" tvg-name="BCU Marvel HD" tvg-logo="https://app.playlistbox.com/icon/a2dV6vG79n1geMrpqVoQ3EDLAN4b5ryw.png" group-title="🎬 Кино — IPTVru", BCU Marvel HD
+#EXTGRP:Фильмовые
+http://ru02.spr24.net/20818/index.m3u8?token=Ti8qDtheX2PUkt
+#EXTINF:-1 catchup-days="0" tvg-name="BCU MEDIA HD" tvg-logo="https://app.playlistbox.com/icon/PkNpg4maGY0QJolppgoWLRnbqy328jAv.png" group-title="🎬 Кино — IPTVru", BCU MEDIA HD
+#EXTGRP:Фильмовые
+http://ru02.spr24.net/20831/index.m3u8?token=Ti8qDtheX2PUkt
+#EXTINF:-1 catchup-days="0" tvg-name="BCU Premiere HD" tvg-logo="https://app.playlistbox.com/icon/mGYXlVJ1Da0RjxXDevxzy8dek2wvP5gW.png" group-title="🎬 Кино — IPTVru", BCU Premiere HD
+#EXTGRP:Фильмовые
+http://ru02.spr24.net/20819/index.m3u8?token=Ti8qDtheX2PUkt
+#EXTINF:-1 catchup-days="0" tvg-name="BCU Reality HD" tvg-logo="https://app.playlistbox.com/icon/jk07Ev2J56XayZ7yJ2xArgRlD9de8NWP.png" group-title="🎬 Кино — IPTVru", BCU Reality HD
+#EXTGRP:Фильмовые
+http://ru02.spr24.net/20826/index.m3u8?token=Ti8qDtheX2PUkt
+#EXTINF:-1 catchup-days="0" tvg-name="BCU Romantic HD" tvg-logo="https://app.playlistbox.com/icon/yYJGdpa7X3k5mZddOYZrv4jR21qgEADK.png" group-title="🎬 Кино — IPTVru", BCU Romantic HD
+#EXTGRP:Фильмовые
+http://ru02.spr24.net/20820/index.m3u8?token=Ti8qDtheX2PUkt
+#EXTINF:-1 catchup-days="0" tvg-name="BCU Ruserial HD" tvg-logo="https://app.playlistbox.com/icon/V5EYdPgA0beWmo2z5mol2Qpvy9L6KJa3.png" group-title="🎬 Кино — IPTVru", BCU Ruserial HD
+#EXTGRP:Фильмовые
+http://ru02.spr24.net/20836/index.m3u8?token=Ti8qDtheX2PUkt
+#EXTINF:-1 catchup-days="0" tvg-name="BCU Russian HD" tvg-logo="https://app.playlistbox.com/icon/lgyq19r83p50mxYybqxVkQXvADRObGP7.png" group-title="🎬 Кино — IPTVru", BCU Russian HD
+#EXTGRP:Фильмовые
+http://ru02.spr24.net/20821/index.m3u8?token=Ti8qDtheX2PUkt
+#EXTINF:-1 catchup-days="0" tvg-name="BCU Stars HD" tvg-logo="https://app.playlistbox.com/icon/8yEqmeblB579jow6k1ZOK3Vvd1QJARY2.png" group-title="🎬 Кино — IPTVru", BCU Stars HD
+#EXTGRP:Фильмовые
+http://ru02.spr24.net/20833/index.m3u8?token=Ti8qDtheX2PUkt
+#EXTINF:-1 catchup-days="0" tvg-name="BCU Survival HD" tvg-logo="https://app.playlistbox.com/icon/mGYXlVJ1Da0RjxXV9BZzy8dek2wvP5gW.png" group-title="🎬 Кино — IPTVru", BCU Survival HD
+#EXTGRP:Фильмовые
+http://ru02.spr24.net/20838/index.m3u8?token=Ti8qDtheX2PUkt
+#EXTINF:-1 catchup-days="0" tvg-name="BCU TruMotion HD" tvg-logo="https://app.playlistbox.com/icon/jk07Ev2J56XayZ7yWbxArgRlD9de8NWP.png" group-title="🎬 Кино — IPTVru", BCU TruMotion HD
+#EXTGRP:Фильмовые
+http://ru02.spr24.net/20847/index.m3u8?token=Ti8qDtheX2PUkt
+#EXTINF:-1 catchup-days="0" tvg-name="BCU VHS HD" tvg-logo="https://app.playlistbox.com/icon/7gAKaznkE1ybVxB86lZ0PGQ4d98RpY2O.png" group-title="🎬 Кино — IPTVru", BCU VHS HD
+#EXTGRP:Фильмовые
+http://ru02.spr24.net/20822/index.m3u8?token=Ti8qDtheX2PUkt
+#EXTINF:-1 catchup-days="0" tvg-name="BCU Кинозал Premiere 1 HD" tvg-logo="https://app.playlistbox.com/icon/WBRJkX1bvDqj5xz2jmx4KLPzglr60QA7.png" group-title="🎬 Кино — IPTVru", BCU Кинозал Premiere 1 HD
+#EXTGRP:Фильмовые
+http://ru02.spr24.net/20823/index.m3u8?token=Ti8qDtheX2PUkt
+#EXTINF:-1 catchup-days="0" tvg-name="BCU Кинозал Premiere 2 HD" tvg-logo="https://app.playlistbox.com/icon/0B7b8PKO54QkGZ6KbroNEqAYzmrVWyjg.png" group-title="🎬 Кино — IPTVru", BCU Кинозал Premiere 2 HD
+#EXTGRP:Фильмовые
+http://ru02.spr24.net/20824/index.m3u8?token=Ti8qDtheX2PUkt
+#EXTINF:-1 catchup-days="0" tvg-name="BCU Кинозал Premiere 3 HD" tvg-logo="https://app.playlistbox.com/icon/5YDKwr2BqLzpgZe5VdZVW8J7GyvOXld6.png" group-title="🎬 Кино — IPTVru", BCU Кинозал Premiere 3 HD
+#EXTGRP:Фильмовые
+http://ru02.spr24.net/20825/index.m3u8?token=Ti8qDtheX2PUkt
+#EXTINF:-1 catchup-days="0" tvg-name="BCU Кинозал Premiere Ultra 4K" group-title="🎬 Кино — IPTVru", BCU Кинозал Premiere Ultra 4K
+#EXTGRP:Фильмовые
+http://ru02.spr24.net/20848/index.m3u8?token=Ti8qDtheX2PUkt
+#EXTINF:-1 catchup-days="0" tvg-name="BCU Сваты HD" tvg-logo="https://app.playlistbox.com/icon/lRXp9zJO7B0WeZ1a44Z68y35DwQnGrjA.png" group-title="🎬 Кино — IPTVru", BCU Сваты HD
+#EXTGRP:Фильмовые
+http://ru02.spr24.net/20829/index.m3u8?token=Ti8qDtheX2PUkt
+#EXTINF:-1 catchup-days="0" tvg-name="BCU СССР HD [REZERV]" group-title="🎬 Кино — IPTVru", BCU СССР HD [REZERV]
+#EXTGRP:Фильмовые
+http://ru02.spr24.net/20830/index.m3u8?token=Ti8qDtheX2PUkt
+#EXTINF:-1 tvg-id="viasat-sport" tvg-name="Viasat Sport HD" tvg-logo="https://app.playlistbox.com/icon/Ol64rgEeNLQpPAxORpo7Yav3GnwkqmBz.png" group-title="🎬 Кино — IPTVru", Viasat Sport HD
+#EXTGRP:Фильмовые
+https://bl.uma.media/live/485548/HLS/4614144_3,2883584/2/1/playlist.m3u8
+#EXTINF:-1 tvg-rec="7" tvg-name="CineMan" tvg-logo="https://app.playlistbox.com/icon/ROQV8j3aWyE2vxp1JQMwb4Gle19kPLKn.png" group-title="🎬 Кино — IPTVru", CineMan
+#EXTGRP:Фильмовые
+http://d1525871.akadatel.com/iptv/ZKW8EHAZG2XM38/11004/index.m3u8
+#EXTINF:-1 tvg-rec="7" tvg-name="CineMan Action" tvg-logo="https://app.playlistbox.com/icon/l64rgEeNLQpPAxO24wo7Yav3GnwkqmBz.png" group-title="🎬 Кино — IPTVru", CineMan Action
+#EXTGRP:Фильмовые
+http://d1525871.akadatel.com/iptv/ZKW8EHAZG2XM38/11006/index.m3u8
+#EXTINF:-1 tvg-rec="7" tvg-name="CineMan Marvel" tvg-logo="https://app.playlistbox.com/icon/GzJ5y6bgn0A4wMg93AoYN1Lr2PjakdQv.png" group-title="🎬 Кино — IPTVru", CineMan Marvel
+#EXTGRP:Фильмовые
+http://d1525871.akadatel.com/iptv/ZKW8EHAZG2XM38/11009/index.m3u8
+#EXTINF:-1 tvg-rec="0" tvg-name="CineMan MiniSeries" tvg-logo="https://app.playlistbox.com/icon/YgKnX27GlDPdkZGEVExV6AOrqyjw9z1W.png" group-title="🎬 Кино — IPTVru", CineMan MiniSeries
+#EXTGRP:Фильмовые
+http://d1525871.akadatel.com/iptv/ZKW8EHAZG2XM38/19437/index.m3u8
+#EXTINF:-1 tvg-rec="0" tvg-name="CineMan Premium" tvg-logo="https://app.playlistbox.com/icon/X2d9PpDYbRjeqxRR6Lxn5k71JNgAKrml.png" group-title="🎬 Кино — IPTVru", CineMan Premium
+#EXTGRP:Фильмовые
+http://d1525871.akadatel.com/iptv/ZKW8EHAZG2XM38/20112/index.m3u8
+#EXTINF:-1 tvg-rec="7" tvg-name="CineMan Thriller" tvg-logo="https://app.playlistbox.com/icon/mGYXlVJ1Da0RjxXAOWMzy8dek2wvP5gW.png" group-title="🎬 Кино — IPTVru", CineMan Thriller
+#EXTGRP:Фильмовые
+http://d1525871.akadatel.com/iptv/ZKW8EHAZG2XM38/11007/index.m3u8
+#EXTINF:-1 tvg-rec="7" tvg-name="CineMan Top" tvg-logo="https://app.playlistbox.com/icon/qLQeVBN6481ymxnakGoJ9XldROAzkg75.png" group-title="🎬 Кино — IPTVru", CineMan Top
+#EXTGRP:Фильмовые
+http://d1525871.akadatel.com/iptv/ZKW8EHAZG2XM38/11005/index.m3u8
+#EXTINF:-1 tvg-rec="7" tvg-name="CineMan VHS" tvg-logo="https://app.playlistbox.com/icon/V5EYdPgA0beWmo29XzZl2Qpvy9L6KJa3.png" group-title="🎬 Кино — IPTVru", CineMan VHS
+#EXTGRP:Фильмовые
+http://d1525871.akadatel.com/iptv/ZKW8EHAZG2XM38/11012/index.m3u8
+#EXTINF:-1 tvg-rec="0" tvg-name="CineMan Катастрофы" tvg-logo="https://app.playlistbox.com/icon/jk07Ev2J56XayZ7yn8xArgRlD9de8NWP.png" group-title="🎬 Кино — IPTVru", CineMan Катастрофы
+#EXTGRP:Фильмовые
+http://d1525871.akadatel.com/iptv/ZKW8EHAZG2XM38/15106/index.m3u8
+#EXTINF:-1 tvg-rec="7" tvg-name="CineMan Комедия" tvg-logo="https://app.playlistbox.com/icon/yYJGdpa7X3k5mZdQ1qorv4jR21qgEADK.png" group-title="🎬 Кино — IPTVru", CineMan Комедия
+#EXTGRP:Фильмовые
+http://d1525871.akadatel.com/iptv/ZKW8EHAZG2XM38/11011/index.m3u8
+#EXTINF:-1 tvg-rec="0" tvg-name="CineMan Лесник" tvg-logo="https://app.playlistbox.com/icon/q94OaJj6rD5gYx8ywYM1ELBXGWRzPQ0A.png" group-title="🎬 Кино — IPTVru", CineMan Лесник
+#EXTGRP:Фильмовые
+http://d1525871.akadatel.com/iptv/ZKW8EHAZG2XM38/16065/index.m3u8
+#EXTINF:-1 tvg-rec="7" tvg-name="CineMan Мелодрама" tvg-logo="https://app.playlistbox.com/icon/LqEygb36eAPXvx4VdOZw1B4J20a7VGdn.png" group-title="🎬 Кино — IPTVru", CineMan Мелодрама
+#EXTGRP:Фильмовые
+http://d1525871.akadatel.com/iptv/ZKW8EHAZG2XM38/11008/index.m3u8
+#EXTINF:-1 tvg-rec="0" tvg-name="CineMan Ментовские войны" tvg-logo="https://app.playlistbox.com/icon/7gAKaznkE1ybVxBEn2o0PGQ4d98RpY2O.png" group-title="🎬 Кино — IPTVru", CineMan Ментовские войны
+#EXTGRP:Фильмовые
+http://d1525871.akadatel.com/iptv/ZKW8EHAZG2XM38/16063/index.m3u8
+#EXTINF:-1 tvg-rec="0" tvg-name="CineMan ПёС" tvg-logo="https://app.playlistbox.com/icon/eYB3LgjD7G8WdoDPeYoAXpwKq5mPJvV9.png" group-title="🎬 Кино — IPTVru", CineMan ПёС
+#EXTGRP:Фильмовые
+http://d1525871.akadatel.com/iptv/ZKW8EHAZG2XM38/16064/index.m3u8
+#EXTINF:-1 tvg-rec="7" tvg-name="CineMan РуКино" tvg-logo="https://app.playlistbox.com/icon/lgyq19r83p50mxYAgexVkQXvADRObGP7.png" group-title="🎬 Кино — IPTVru", CineMan РуКино
+#EXTGRP:Фильмовые
+http://d1525871.akadatel.com/iptv/ZKW8EHAZG2XM38/11013/index.m3u8
+#EXTINF:-1 tvg-rec="7" tvg-name="CineMan Сваты" tvg-logo="https://app.playlistbox.com/icon/8yEqmeblB579jowzGdZOK3Vvd1QJARY2.png" group-title="🎬 Кино — IPTVru", CineMan Сваты
+#EXTGRP:Фильмовые
+http://d1525871.akadatel.com/iptv/ZKW8EHAZG2XM38/11014/index.m3u8
+#EXTINF:-1 tvg-rec="0" tvg-name="CineMan Симпсоны" tvg-logo="https://app.playlistbox.com/icon/NqyYR0G5WKaBVxbXjPZ9wmD7pjLP28OE.png" group-title="🎬 Кино — IPTVru", CineMan Симпсоны
+#EXTGRP:Фильмовые
+http://d1525871.akadatel.com/iptv/ZKW8EHAZG2XM38/15101/index.m3u8
+#EXTINF:-1 tvg-rec="0" tvg-name="CineMan Скорая Помощь" tvg-logo="https://app.playlistbox.com/icon/YgKnX27GlDPdkZG0RPoV6AOrqyjw9z1W.png" group-title="🎬 Кино — IPTVru", CineMan Скорая Помощь
+#EXTGRP:Фильмовые
+http://d1525871.akadatel.com/iptv/ZKW8EHAZG2XM38/15100/index.m3u8
+#EXTINF:-1 tvg-rec="7" tvg-name="CineMan Ужасы" tvg-logo="https://app.playlistbox.com/icon/l5gOW7dpJq9LRZAdkGMEkNQX2Bn6V1bA.png" group-title="🎬 Кино — IPTVru", CineMan Ужасы
+#EXTGRP:Фильмовые
+http://d1525871.akadatel.com/iptv/ZKW8EHAZG2XM38/11010/index.m3u8
+#EXTINF:-1 tvg-rec="0" tvg-name="KLI Action FHD" group-title="🎬 Кино — IPTVru", KLI Action FHD
+#EXTGRP:Фильмовые
+http://d1525871.akadatel.com/iptv/ZKW8EHAZG2XM38/20051/index.m3u8
+#EXTINF:-1 tvg-rec="0" tvg-name="KLI Cinema HD" tvg-logo="https://app.playlistbox.com/icon/YgKnX27GlDPdkZG0eEoV6AOrqyjw9z1W.png" group-title="🎬 Кино — IPTVru", KLI Cinema HD
+#EXTGRP:Фильмовые
+http://d1525871.akadatel.com/iptv/ZKW8EHAZG2XM38/16078/index.m3u8
+#EXTINF:-1 tvg-rec="0" tvg-name="KLI Club FHD" tvg-logo="https://app.playlistbox.com/icon/jk07Ev2J56XayZ7LQ8oArgRlD9de8NWP.png" group-title="🎬 Кино — IPTVru", KLI Club FHD
+#EXTGRP:Фильмовые
+http://d1525871.akadatel.com/iptv/ZKW8EHAZG2XM38/19319/index.m3u8
+#EXTINF:-1 tvg-rec="0" tvg-name="KLI Comedy HD" tvg-logo="https://app.playlistbox.com/icon/K8XYmkqA6jOWBxPaW6MDE1bQl3R4Gyan.png" group-title="🎬 Кино — IPTVru", KLI Comedy HD
+#EXTGRP:Фильмовые
+http://d1525871.akadatel.com/iptv/ZKW8EHAZG2XM38/16080/index.m3u8
+#EXTINF:-1 tvg-rec="0" tvg-name="KLI Drama FHD" group-title="🎬 Кино — IPTVru", KLI Drama FHD
+#EXTGRP:Фильмовые
+http://d1525871.akadatel.com/iptv/ZKW8EHAZG2XM38/20053/index.m3u8
+#EXTINF:-1 tvg-rec="0" tvg-name="KLI Family HD" tvg-logo="https://app.playlistbox.com/icon/LqEygb36eAPXvx4XNexw1B4J20a7VGdn.png" group-title="🎬 Кино — IPTVru", KLI Family HD
+#EXTGRP:Фильмовые
+http://d1525871.akadatel.com/iptv/ZKW8EHAZG2XM38/18176/index.m3u8
+#EXTINF:-1 tvg-rec="0" tvg-name="KLI Fantastic HD" tvg-logo="https://app.playlistbox.com/icon/1VewAOEpa7GKmZkpvkoQzj3nX6k098Rl.png" group-title="🎬 Кино — IPTVru", KLI Fantastic HD
+#EXTGRP:Фильмовые
+http://d1525871.akadatel.com/iptv/ZKW8EHAZG2XM38/18050/index.m3u8
+#EXTINF:-1 tvg-rec="0" tvg-name="KLI Fantasy FHD" group-title="🎬 Кино — IPTVru", KLI Fantasy FHD
+#EXTGRP:Фильмовые
+http://d1525871.akadatel.com/iptv/ZKW8EHAZG2XM38/20054/index.m3u8
+#EXTINF:-1 tvg-rec="0" tvg-name="KLI History HD" tvg-logo="https://app.playlistbox.com/icon/YgKnX27GlDPdkZG0kOoV6AOrqyjw9z1W.png" group-title="🎬 Кино — IPTVru", KLI History HD
+#EXTGRP:Фильмовые
+http://d1525871.akadatel.com/iptv/ZKW8EHAZG2XM38/18047/index.m3u8
+#EXTINF:-1 tvg-rec="0" tvg-name="KLI Horror FHD" group-title="🎬 Кино — IPTVru", KLI Horror FHD
+#EXTGRP:Фильмовые
+http://d1525871.akadatel.com/iptv/ZKW8EHAZG2XM38/20050/index.m3u8
+#EXTINF:-1 tvg-rec="0" tvg-name="KLI Netflix HD" tvg-logo="https://app.playlistbox.com/icon/8gDbA7qlEn341oyPXJZGdyX9vwPLOWm5.png" group-title="🎬 Кино — IPTVru", KLI Netflix HD
+#EXTGRP:Фильмовые
+http://d1525871.akadatel.com/iptv/ZKW8EHAZG2XM38/20177/index.m3u8
+#EXTINF:-1 tvg-rec="0" tvg-name="KLI Premium HD" tvg-logo="https://app.playlistbox.com/icon/LqEygb36eAPXvx4Xvyxw1B4J20a7VGdn.png" group-title="🎬 Кино — IPTVru", KLI Premium HD
+#EXTGRP:Фильмовые
+http://d1525871.akadatel.com/iptv/ZKW8EHAZG2XM38/18048/index.m3u8
+#EXTINF:-1 tvg-rec="0" tvg-name="KLI Retro HD" tvg-logo="https://app.playlistbox.com/icon/Yw9lbPDOG1VRKZ5EN3Ze8pm3LXjzgkQ2.png" group-title="🎬 Кино — IPTVru", KLI Retro HD
+#EXTGRP:Фильмовые
+http://d1525871.akadatel.com/iptv/ZKW8EHAZG2XM38/18177/index.m3u8
+#EXTINF:-1 tvg-rec="0" tvg-name="KLI Russian HD" tvg-logo="https://app.playlistbox.com/icon/Yw9lbPDOG1VRKZ5EvKZe8pm3LXjzgkQ2.png" group-title="🎬 Кино — IPTVru", KLI Russian HD
+#EXTGRP:Фильмовые
+http://d1525871.akadatel.com/iptv/ZKW8EHAZG2XM38/18049/index.m3u8
+#EXTINF:-1 tvg-rec="0" tvg-name="KLI Thriller HD" tvg-logo="https://app.playlistbox.com/icon/0B7b8PKO54QkGZ6XN1xNEqAYzmrVWyjg.png" group-title="🎬 Кино — IPTVru", KLI Thriller HD
+#EXTGRP:Фильмовые
+http://d1525871.akadatel.com/iptv/ZKW8EHAZG2XM38/18174/index.m3u8
+#EXTINF:-1 tvg-rec="0" tvg-name="KLI VHS HD" tvg-logo="https://app.playlistbox.com/icon/NqyYR0G5WKaBVxbXAPZ9wmD7pjLP28OE.png" group-title="🎬 Кино — IPTVru", KLI VHS HD
+#EXTGRP:Фильмовые
+http://d1525871.akadatel.com/iptv/ZKW8EHAZG2XM38/18173/index.m3u8
+#EXTINF:-1 tvg-rec="0" tvg-name="KLI Киносерия FHD" tvg-logo="https://app.playlistbox.com/icon/7gAKaznkE1ybVxBvOyx0PGQ4d98RpY2O.png" group-title="🎬 Кино — IPTVru", KLI Киносерия FHD
+#EXTGRP:Фильмовые
+http://d1525871.akadatel.com/iptv/ZKW8EHAZG2XM38/19400/index.m3u8
+#EXTINF:-1 tvg-rec="0" tvg-name="KLI СССР HD" tvg-logo="https://app.playlistbox.com/icon/q94OaJj6rD5gYx8jGJZ1ELBXGWRzPQ0A.png" group-title="🎬 Кино — IPTVru", KLI СССР HD
+#EXTGRP:Фильмовые
+http://d1525871.akadatel.com/iptv/ZKW8EHAZG2XM38/18175/index.m3u8
+#EXTINF:-1 tvg-name="Кинозал 1" tvg-logo="https://app.playlistbox.com/icon/GzJ5y6bgn0A4wMgAVzoYN1Lr2PjakdQv.png" group-title="🎬 Кино — IPTVru", Кинозал 1
+#EXTGRP:Фильмовые
+http://rhsbjv7k.tvclub.xyz/iptv/CRU56KQKTF6BAH/18126/index.m3u8
+#EXTINF:-1 tvg-name="Кинозал 2" tvg-logo="https://app.playlistbox.com/icon/yYJGdpa7X3k5mZdPalZrv4jR21qgEADK.png" group-title="🎬 Кино — IPTVru", Кинозал 2
+#EXTGRP:Фильмовые
+http://rhsbjv7k.tvclub.xyz/iptv/CRU56KQKTF6BAH/18127/index.m3u8
+#EXTINF:-1 tvg-name="Кинозал 3" tvg-logo="https://app.playlistbox.com/icon/lgyq19r83p50mxYjPOMVkQXvADRObGP7.png" group-title="🎬 Кино — IPTVru", Кинозал 3
+#EXTGRP:Фильмовые
+http://rhsbjv7k.tvclub.xyz/iptv/CRU56KQKTF6BAH/18128/index.m3u8
+#EXTINF:-1 tvg-name="Кинозал 4" tvg-logo="https://app.playlistbox.com/icon/8yEqmeblB579jowybEMOK3Vvd1QJARY2.png" group-title="🎬 Кино — IPTVru", Кинозал 4
+#EXTGRP:Фильмовые
+http://rhsbjv7k.tvclub.xyz/iptv/CRU56KQKTF6BAH/18129/index.m3u8
+#EXTINF:-1 tvg-name="Кинозал 5" tvg-logo="https://app.playlistbox.com/icon/l5gOW7dpJq9LRZAX27MEkNQX2Bn6V1bA.png" group-title="🎬 Кино — IPTVru", Кинозал 5
+#EXTGRP:Фильмовые
+http://rhsbjv7k.tvclub.xyz/iptv/CRU56KQKTF6BAH/18130/index.m3u8
+#EXTINF:-1 tvg-name="Кинозал 6" tvg-logo="https://app.playlistbox.com/icon/7gAKaznkE1ybVxB2dwx0PGQ4d98RpY2O.png" group-title="🎬 Кино — IPTVru", Кинозал 6
+#EXTGRP:Фильмовые
+http://rhsbjv7k.tvclub.xyz/iptv/CRU56KQKTF6BAH/18131/index.m3u8
+#EXTINF:-1 tvg-name="Кинозал 7" tvg-logo="https://app.playlistbox.com/icon/eYB3LgjD7G8WdoDVwNMAXpwKq5mPJvV9.png" group-title="🎬 Кино — IPTVru", Кинозал 7
+#EXTGRP:Фильмовые
+http://rhsbjv7k.tvclub.xyz/iptv/CRU56KQKTF6BAH/18132/index.m3u8
+#EXTINF:-1 tvg-name="Кинозал 8" tvg-logo="https://app.playlistbox.com/icon/q94OaJj6rD5gYx8dL4x1ELBXGWRzPQ0A.png" group-title="🎬 Кино — IPTVru", Кинозал 8
+#EXTGRP:Фильмовые
+http://rhsbjv7k.tvclub.xyz/iptv/CRU56KQKTF6BAH/18133/index.m3u8
+#EXTINF:-1 tvg-name="Кинозал 9" tvg-logo="https://app.playlistbox.com/icon/lRXp9zJO7B0WeZ1Vero68y35DwQnGrjA.png" group-title="🎬 Кино — IPTVru", Кинозал 9
+#EXTGRP:Фильмовые
+http://rhsbjv7k.tvclub.xyz/iptv/CRU56KQKTF6BAH/18134/index.m3u8
+#EXTINF:-1 tvg-name="Кинозал 10" tvg-logo="https://app.playlistbox.com/icon/a2dV6vG79n1geMrdwEoQ3EDLAN4b5ryw.png" group-title="🎬 Кино — IPTVru", Кинозал 10
+#EXTGRP:Фильмовые
+http://rhsbjv7k.tvclub.xyz/iptv/CRU56KQKTF6BAH/18135/index.m3u8
+#EXTINF:-1 tvg-name="Кинозал 11" tvg-logo="https://app.playlistbox.com/icon/mGYXlVJ1Da0RjxXaP2Mzy8dek2wvP5gW.png" group-title="🎬 Кино — IPTVru", Кинозал 11
+#EXTGRP:Фильмовые
+http://rhsbjv7k.tvclub.xyz/iptv/CRU56KQKTF6BAH/18136/index.m3u8
+#EXTINF:-1 tvg-name="Кинозал 12" tvg-logo="https://app.playlistbox.com/icon/V5EYdPgA0beWmo2Kb6xl2Qpvy9L6KJa3.png" group-title="🎬 Кино — IPTVru", Кинозал 12
+#EXTGRP:Фильмовые
+http://rhsbjv7k.tvclub.xyz/iptv/CRU56KQKTF6BAH/18137/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", .Black
+http://158.101.222.193:88/georgia_play.php?id=black
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", .Red
+http://178.124.152.238:8088/sony
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", .Red HD
+http://77.235.1.19:8000/play/a07e/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", .Sci-Fi
+http://178.124.179.122:8088/Sci-Fi/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", .Sci-Fi HD
+http://45.159.74.22/Kinoseriya/mono.m3u8
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", Дом кино
+https://streaming101.goodstream.cyou/live/44-req_offset_28000000-req_window_0-1k_v5.m3u8
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", Дом кино Премиум
+http://178.217.72.66:8080/Dom_Kino_Premium_HD/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", Дорама
+http://tvip.btk.teleos.ru:8081/chid516/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", Дорама HD
+http://95.85.109.219:7000/play/a05v
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", Еврокино
+http://31.210.208.171:8080/evrokino/index.m3u8?token=+W2MSER
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", Еврокино HD
+http://89.221.57.5:8000/play/a00o/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", Иллюзион+
+http://158.160.149.81:8080/88/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", Иллюзион+ HD
+http://89.221.57.5:8000/play/a00p/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", Индийское кино
+http://188.113.190.12/329/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", Индия
+http://158.101.222.193:88/georgia_play.php?id=zeetv
+#EXTINF:-1 tvg-id="kineko" group-title="🎬 Кино — MaximKiselev", Кинеко
+http://178.217.72.66:8080/kineko/index.m3u8
+#EXTINF:-1 tvg-id="kineko" group-title="🎬 Кино — MaximKiselev", Кинеко HD
+http://77.235.1.19:8000/play/a06z/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", Кино 1 Int.
+http://213.172.73.132:8081/nimble_live/kino_1_int/playlist.m3u8
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", Кино ТВ
+http://vod.tuva.ru/kinotv/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", Кино ТВ +4
+http://77.235.1.19:8000/play/a068/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", Кино ТВ HD
+http://77.235.1.19:8000/play/a05l/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", Кинокомедия
+http://178.217.72.66:8080/Kinokomediya/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", Кинокомедия HD
+http://45.159.74.22/Kinokomedia/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", Киноман
+http://77.235.1.19:8000/play/a06r/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", Киномикс
+http://31.210.208.171:8080/kinomix/index.m3u8?token=+W2MSER
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", Киномикс HD
+http://77.235.1.19:8000/play/a05k/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", Кинопоказ
+http://31.210.208.171:8080/kinopokaz/index.m3u8?token=+W2MSER
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", Кинопоказ HD
+http://178.217.72.66:8080/kinopokazhd/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", Кинопремьера
+http://tvip.btk.teleos.ru:8081/chid518/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", Кинопремьера HD
+http://178.124.179.122:8088/Kinopremiera/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", Киносвидание
+http://tvip.btk.teleos.ru:8081/chid521/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", Киносемья
+http://tvip.btk.teleos.ru:8081/chid517/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", Киносемья HD
+http://77.235.1.19:8000/play/a06a/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", Киносерия
+http://31.210.208.171:8080/kinoseriya/index.m3u8?token=+W2MSER
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", Киносерия HD
+http://95.85.109.219:7000/play/a087
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", Киноужас
+http://31.210.208.171:8080/kinouzhas/index.m3u8?token=+W2MSER
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", Киноужас HD
+http://95.85.109.219:7000/play/a00y
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", Кинохит
+http://158.101.222.193:88/georgia_play.php?id=kinohit
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", Кинохит HD
+http://77.235.1.19:8000/play/a04f/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", Комедийное HD
+http://178.217.72.66:8080/komediynoe/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", Комедия
+http://178.217.72.66:8080/Komediya/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", Любимое кино
+http://77.235.1.19:8000/play/a08h/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", Мир сериала HD
+http://178.217.72.66:8080/Mir_Seriala/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", Мосфильм. Золотая коллекция
+http://178.217.72.66:8080/mosfilm/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", Мужское кино
+http://158.101.222.193:88/georgia_play.php?id=interesnoetv
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", Мужское кино HD
+http://77.235.1.19:8000/play/a08d/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", Наш кинопоказ HD
+http://178.217.72.66:8080/nashkinopokazhd/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", Наше крутое HD
+http://178.217.72.66:8080/nashekrutoe/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", Наше новое кино
+http://31.210.208.171:8080/nashe_novoe_kino/index.m3u8?token=+W2MSER
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", Наше новое кино HD
+http://87.246.54.249:8085/NasheKino/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", НСТ
+http://31.210.208.171:8080/nst/index.m3u8?token=+W2MSER
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev" tvg-id="ntv-xit", НТВ-Хит
+http://cdn.ntv.ru/th_hit/tracks-v1a1/playlist.m3u8
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev" tvg-id="ntv-serial", НТВ-Сериал
+http://cdn.ntv.ru/th_serial/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", Премиальное HD
+http://178.217.72.66:8080/kinopremium/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", Ретро
+http://178.212.71.253:8000/play/90/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", Родное кино
+http://178.217.72.66:8080/Rodnoe_Kino/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", Романтичное HD
+http://158.160.149.81:8080/8823/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", Русский бестселлер
+http://178.217.72.66:8080/russkiy_bestseller/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", Русский детектив
+http://77.235.1.19:8000/play/a08f/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", Русский иллюзион
+http://195.26.83.96:7006/play/a00y/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", Русский иллюзион HD
+http://89.221.57.5:8000/play/a00t/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", Русский роман
+http://77.235.1.19:8000/play/a08e/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", Сапфир
+http://158.160.149.81:8080/8191/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", Сапфир HD
+http://77.235.1.19:8000/play/a070/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", Синема HD
+http://178.124.152.238:8088/cinema
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", Сити Эдем — Киноазия
+https://autopilot.catcast.tv/content/34393/index.m3u8?password=promolive
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", Сити Эдем — Кинодок
+https://autopilot.catcast.tv/content/38354/index.m3u8?password=promolive
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", Сити Эдем — Киноклассика
+https://autopilot.catcast.tv/content/34185/index.m3u8?password=promolive
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev" tvg-id="40783", Сити Эдем — Киномистика
+https://autopilot.catcast.tv/content/40783/index.m3u8?password=promolive
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", Сити Эдем — Киносемья
+https://autopilot.catcast.tv/content/38128/index.m3u8?password=promolive
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev" tvg-id="41333", Сити Эдем — Киноэкшен
+https://autopilot.catcast.tv/content/41333/index.m3u8?password=promolive
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev" tvg-id="46209", Сити Эдем — Теленовелла
+https://autopilot.catcast.tv/content/46209/index.m3u8?password=promolive
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev" tvg-id="34246", Сити Эдем — Христианский
+https://autopilot.catcast.tv/content/34246/index.m3u8?password=promolive
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", ТВ21
+http://31.210.208.171:8080/xxi/index.m3u8?token=+W2MSER
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", Феникс Плюс Кино
+http://158.101.222.193:88/georgia_play.php?id=fenikspluskino
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", Хит HD
+http://178.217.72.66:8080/hithd/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", Amedia 1
+http://158.101.222.193:88/georgia_play.php?id=amedia
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", Amedia 1 HD
+http://178.217.72.66:8080/A1/video.m3u8
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", Amedia 2
+http://158.101.222.193:88/georgia_play.php?id=amedia2
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", Amedia 2 HD
+http://178.217.72.66:8080/A2/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", Amedia Hit
+http://178.217.72.66:8080/Amedia_Hit/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", Amedia Hit HD
+http://77.235.1.19:8000/play/a05f/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", Amedia Premium
+http://195.18.23.20:8000/play/3/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", Amedia Premium HD
+http://178.217.72.66:8080/Amedia_Premium_HD/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", BCU Action HD
+http://178.217.72.66:8080/BCUActionHD/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", BCU Catastrophe HD
+http://178.217.72.66:8080/BCUCatastropheHD/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", BCU Cinema HD
+http://178.217.72.66:8080/BCUCinemaHD/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", BCU Comedy HD
+http://178.217.72.66:8080/BCUComedyHD/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", BCU Fantastic HD
+http://178.217.72.66:8080/BCUFantasticHD/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", BCU FilMystic HD
+http://178.217.72.66:8080/BCUFilMysticHD/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", BCU History HD
+http://178.217.72.66:8080/BCUHistoryHD/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", BCU Kinorating HD
+http://178.217.72.66:8080/BCUKinoratingHD/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", BCU Premiere HD
+http://178.217.72.66:8080/BCUPremiereHD/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", BCU Romantic HD
+http://178.217.72.66:8080/BCURomanticHD/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", BCU Stars HD
+http://178.217.72.66:8080/BCUStarsHD/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", BCU VHS HD
+http://178.217.72.66:8080/BCUVHSHD/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", Bollywood
+http://178.217.72.66:8080/Bollywood_HD/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", Bollywood HD
+http://158.160.149.81:8080/1520/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", Bolt
+http://77.235.1.19:8000/play/a04d/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", Bolt HD
+http://178.217.72.66:8080/bolt/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", Cinema
+http://catchup.videoline.ru/cinema/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", Cinema HD
+http://77.235.1.19:8000/play/a01d/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", Cineman HD
+http://178.217.72.66:8080/CineMan/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", Cineman Action HD
+http://178.217.72.66:8080/CineMan_Action/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", Cineman Marvel HD
+http://178.217.72.66:8080/CineMan_Marvel/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", Cineman Top HD
+http://178.217.72.66:8080/CineMan_Top/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", Cineman VHS HD
+http://178.217.72.66:8080/CineMan_VHS/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", Cineman Комедия HD
+http://178.217.72.66:8080/CineMan_Comedy/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", Cineman Мелодрама HD
+http://178.217.72.66:8080/CineMan_Melodrama/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", Cineman Триллер HD
+http://178.217.72.66:8080/CineMan_Thriller/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", Comedy Central
+http://141.95.55.143/CH295/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", FAN
+http://31.210.208.171:8080/fan/index.m3u8?token=+W2MSER
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", FilmBox
+http://77.235.1.19:8000/play/a081/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", FilmBox Arthouse
+http://77.235.1.19:8000/play/a082/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", FlixSnip HD
+http://178.217.72.66:8080/flixsnip/video.m3u8
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", FX
+http://45.159.74.22/Fox/mono.m3u8
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", FX HD
+http://95.85.109.219:7000/play/a062
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", FX Life HD
+http://95.85.109.219:7000/play/a065
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", Hollywood
+http://178.217.72.66:8080/hollywood/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", Hollywood HD
+http://178.217.72.66:8080/hollywoodhd/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", Kino24
+http://77.235.1.19:8000/play/a012/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", KinoJam 1 HD
+http://158.160.149.81:8080/8194/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", KinoLiving HD
+http://95.85.109.219:7000/play/a05x
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", Plan_B
+http://77.235.1.19:8000/play/a04z/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", Plan_B HD
+http://85.117.61.97:8000/play/a016/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", Red Premium HD
+http://95.85.109.219:7000/play/a06e
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", Red Thriller HD
+http://95.85.109.219:7000/play/a06h
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", Romance
+http://77.235.1.19:8000/play/a050/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", Saga TV
+http://178.212.71.253:8001/play/144/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", Saga TV HD
+http://95.85.109.219:7000/play/a05w
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", Scream HD
+http://158.160.149.81:8080/8229/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", Shot TV
+http://77.235.1.19:8000/play/a075/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", Star Cinema
+http://77.235.1.19:8000/play/a043/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", Star Family
+http://77.235.1.19:8000/play/a042/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", Start Air
+http://77.235.1.19:8000/play/a07k/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", Start Air HD
+https://livetv.mylifeisgood.net.ru/channels/strwc.m3u8
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", Start World
+http://77.235.1.19:8000/play/a07l/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", Start World HD
+https://livetv.mylifeisgood.net.ru/channels/strvf.m3u8
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", Suspense
+http://77.235.1.19:8000/play/a051/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", Timeless Dizi
+http://77.235.1.19:8000/play/a083/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", TV1000 Русское
+http://213.169.39.30:5006
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", VHS-ка HD
+http://stream1.prizma.link/VHS/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", Viasat Kino Comedy HD 🛡
+http://ukr.ukrainske.tv/493/tvainua/video.m3u8
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", viju TV1000
+http://178.134.1.158:8081/tv1000/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", viju TV1000 HD
+http://95.85.109.219:7000/play/a08v
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", viju TV1000 action
+http://178.217.72.66:8080/TV_1000_Action/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", viju TV1000 action HD
+http://95.85.109.219:7000/play/a013
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", viju TV1000 romantica
+http://77.235.1.19:8000/play/a05p/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", viju TV1000 русское
+http://85.117.61.97:8000/play/a00x/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", viju TV1000 русское HD
+http://95.85.109.219:7000/play/a08x
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", viju+ Comedy
+http://87.246.54.249:8085/Viju_Comedy/mpegts
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", viju+ Comedy HD
+http://77.235.1.19:8000/play/a05e/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", viju+ Megahit
+http://87.246.54.249:8085/Viju_Megahit/mpegts
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", viju+ Megahit HD
+http://77.235.1.19:8000/play/a05d/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", viju+ Premiere
+http://87.246.54.249:8085/Viju_Premiere/mpegts
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", viju+ Premiere HD
+http://77.235.1.19:8000/play/a05c/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — MaximKiselev", viju+ Serial HD
+http://77.235.1.19:8000/play/a05n/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — RUSSIA_TV",Viju Comedy HD
+https://bl.uma.media/live/485539/HLS/4614144_3/2/1/playlist.m3u8
+#EXTINF:-1 group-title="🎬 Кино — RUSSIA_TV",Viju Megahit HD
+https://bl.uma.media/live/485537/HLS/4614144_3/2/1/playlist.m3u8
+#EXTINF:-1 group-title="🎬 Кино — RUSSIA_TV",Viju Serial HD
+https://bl.uma.media/live/485540/HLS/4614144_3/2/1/playlist.m3u8
+#EXTINF:-1 group-title="🎬 Кино — RUSSIA_TV",Viju TV1000 HD
+https://bl.uma.media/live/485542/HLS/4614144_3/2/1/playlist.m3u8
+#EXTINF:-1 group-title="🎬 Кино — RUSSIA_TV",Viasat Kino Comedy
+http://91.233.215.250:7272/5RqMvVnGzdoBQbf
+#EXTINF:-1 group-title="🎬 Кино — RUSSIA_TV",VIP FAMILY
+https://tbs01-edge11.itdc.ge/tv5/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="🎬 Кино — RUSSIA_TV",VIP HIT
+https://tbs01-edge11.itdc.ge/healthtv/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="🎬 Кино — RUSSIA_TV",НТВ Хит
+http://dmi3y-tv.ru/hls/CH_NTVHIT.m3u8
+#EXTINF:-1 group-title="🎬 Кино — RUSSIA_TV",НТВ Сериал
+http://dmi3y-tv.ru/hls/CH_NTVSERIAL.m3u8
+#EXTINF:-1 group-title="🎬 Кино — RUSSIA_TV",НТВ Стиль
+http://dmi3y-tv.ru/hls/CH_NTVSTIL.m3u8
+#EXTINF:-1 group-title="🎬 Кино — RUSSIA_TV",НТВ Право
+http://dmi3y-tv.ru/hls/CH_NTVPRAVO.m3u8
+#EXTINF:-1 group-title="🎬 Кино — RUSSIA_TV",Победа
+http://91.197.104.34:8080/Pobeda/video.m3u8
+#EXTINF:-1 group-title="🎬 Кино — RUSSIA_TV",Дом Кино Премиум
+http://dmi3y-tv.ru/hls/blrus/CH_DOMKINO_PREMIUM.m3u8
+#EXTINF:-1 group-title="🎬 Кино — RUSSIA_TV",Дом Кино Премиум HD
+https://tbs01-edge11.itdc.ge/domkinopremium/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="🎬 Кино — RUSSIA_TV",Дом Кино
+https://s12.federal.tv:8082/feda/domkino.stream/playlist.m3u8
+#EXTINF:-1 group-title="🎬 Кино — RUSSIA_TV",Русский иллюзион
+https://cdn-cache01.voka.tv:443/live/616.m3u8
+#EXTINF:-1 group-title="🎬 Кино — RUSSIA_TV",ФЕНИКС+КИНО
+https://tbs01-edge11.itdc.ge/fenixkino/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="🎬 Кино — RUSSIA_TV",ИЛЛЮЗИОН+
+https://cdn-cache01.voka.tv:443/live/603.m3u8
+#EXTINF:-1 group-title="🎬 Кино — RUSSIA_TV",Наше новое кино HD
+https://cdn-cache01.voka.tv:443/live/75.m3u8
+#EXTINF:-1 group-title="🎬 Кино — RUSSIA_TV",Русский Бeстсeллeр
+http://dmi3y-tv.ru/hls/CH_RUSSKIY_BESTSELLER.m3u8
+#EXTINF:-1 group-title="🎬 Кино — RUSSIA_TV",КИНО ТВ HD
+http://89.104.114.32:8080/kino_tv_hd/mono.m3u8?token=DWEvjhKS3G
+#EXTINF:-1 group-title="🎬 Кино — RUSSIA_TV",Кинохит
+https://cdn-cache01.voka.tv:443/live/70.m3u8
+#EXTINF:-1 group-title="🎬 Кино — RUSSIA_TV",Мужское кино
+https://cdn-cache01.voka.tv:443/live/74.m3u8
+#EXTINF:-1 group-title="🎬 Кино — RUSSIA_TV",Кинопремьера
+https://cdn-cache01.voka.tv:443/live/73.m3u8
+#EXTINF:-1 group-title="🎬 Кино — RUSSIA_TV",Киносeрия
+https://cdn-cache01.voka.tv:443/live/79.m3u8
+#EXTINF:-1 group-title="🎬 Кино — RUSSIA_TV",Родноe кино
+https://cdn-cache01.voka.tv:443/live/80.m3u8
+#EXTINF:-1 group-title="🎬 Кино — RUSSIA_TV",Киномикс
+https://cdn-cache01.voka.tv:443/live/71.m3u8
+#EXTINF:-1 group-title="🎬 Кино — RUSSIA_TV",Кинопоказ
+http://streamer1.ruslanatv.ru/russia/kinopokaz_sd_2023/playlist.m3u8
+#EXTINF:-1 group-title="🎬 Кино — RUSSIA_TV",Киносемья
+https://cdn-cache01.voka.tv:443/live/72.m3u8
+#EXTINF:-1 group-title="🎬 Кино — RUSSIA_TV",Киносвидание
+https://cdn-cache01.voka.tv:443/live/77.m3u8
+#EXTINF:-1 group-title="🎬 Кино — RUSSIA_TV",Кинокомедия
+https://cdn-cache01.voka.tv:443/live/2116.m3u8
+#EXTINF:-1 group-title="🎬 Кино — RUSSIA_TV",Советское кино
+https://cdn-cache01.voka.tv:443/live/3018.m3u8
+#EXTINF:-1 group-title="🎬 Кино — RUSSIA_TV",Мосфильм.Золотая коллекция
+http://europe3.livetv.az/russia/mosfilm_2023/playlist.m3u8
+#EXTINF:-1 group-title="🎬 Кино — RUSSIA_TV",Кино Сат
+https://cdn-cache01.voka.tv:443/live/59.m3u8
+#EXTINF:-1 group-title="🎬 Кино — RUSSIA_TV",Наше новое кино
+http://europe3.livetv.az/russia/nashe_novoe_kino_sd_new_2023/playlist.m3u8
+#EXTINF:-1 group-title="🎬 Кино — RUSSIA_TV",Остросюжетное HD
+http://213.172.73.133:8081/nimble_live/9009_Остросюжетное_HD/playlist.m3u8
+#EXTINF:-1 group-title="🎬 Кино — RUSSIA_TV",Премиальное HD
+http://213.172.73.133:8081/nimble_live/9008_Премиальное_HD/playlist.m3u8
+#EXTINF:-1 group-title="🎬 Кино — RUSSIA_TV",ЕВРОКИНО
+https://cdn-cache01.voka.tv:443/live/903.m3u8
+#EXTINF:-1 group-title="🎬 Кино — RUSSIA_TV",Советские фильмы мульт
+http://dmi3y-tv.ru/hls/blrus/CH_SOVETSKIEFILMY.m3u8
+#EXTINF:-1 group-title="🎬 Кино — RUSSIA_TV",Муви ТВ
+http://dmi3y-tv.ru/hls/blrus/CH_MUVITV.m3u8
+#EXTINF:-1 group-title="🎬 Кино — RUSSIA_TV",TV XXI
+http://dmi3y-tv.ru/hls/blrus/CH_TVXXI.m3u8
+#EXTINF:-1 group-title="🎬 Кино — RUSSIA_TV",Смотрим Мелодрамы HD
+https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-02.smil/tracks-v5a1/mono.m3u8
+#EXTINF:-1 group-title="🎬 Кино — RUSSIA_TV",Смотрим Детям
+https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-06.smil/tracks-v5a1/mono.m3u8
+#EXTINF:-1 group-title="🎬 Кино — RUSSIA_TV",Hollywood HD
+http://95.67.12.89:9016
+#EXTINF:-1 group-title="🎬 Кино — RUSSIA_TV",Bollywood HD
+http://95.67.12.89:9046
+#EXTINF:-1 group-title="🎬 Кино — RUSSIA_TV",KINO LIVING
+http://95.67.12.89:9089
+#EXTINF:-1 group-title="🎬 Кино — RUSSIA_TV",Amedia Premium HD
+https://cdn-cache01.voka.tv:443/live/511.m3u8
+#EXTINF:-1 group-title="🎬 Кино — RUSSIA_TV",AMEDIA HIT HD
+https://cdn-cache01.voka.tv:443/live/1662.m3u8
+#EXTINF:-1 group-title="🎬 Кино — RUSSIA_TV",Amedia 1 HD
+https://cdn-cache01.voka.tv:443/live/1500.m3u8
+#EXTINF:-1 group-title="🎬 Кино — RUSSIA_TV",AMEDIA 2
+https://cdn-cache01.voka.tv:443/live/171.m3u8
+#EXTINF:-1 group-title="🎬 Кино — RUSSIA_TV",Fox
+https://stream01.vnet.am/Fox/mono.m3u8
+#EXTINF:-1 group-title="🎬 Кино — RUSSIA_TV",FOX LIFE HD
+http://95.67.12.89:9003
+#EXTINF:-1 group-title="🎬 Кино — RUSSIA_TV",Sci-Fi
+https://cdn-cache01.voka.tv:443/live/207.m3u8
+#EXTINF:-1 group-title="🎬 Кино — RUSSIA_TV",BACKUSTV ORIGINAL HD
+http://dmi3y-tv.ru/hls/CH_BACKUSTVORIGINALHD.m3u8
+#EXTINF:-1 group-title="🎬 Кино — RUSSIA_TV",dizi HD
+http://dmi3y-tv.ru/hls/blrus/CH_DIZIHD.m3u8
+#EXTINF:-1 group-title="🎬 Кино — RUSSIA_TV",НСТ
+https://cdn-cache01.voka.tv:443/live/6008.m3u8
+#EXTINF:-1 group-title="🎬 Кино — RUSSIA_TV",BackusTV Страшное
+https://stream.backustv.ru/live/btv2/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — RUSSIA_TV",Viju+ Planet
+https://cdn-cache01.voka.tv:443/live/6006.m3u8
+#EXTINF:-1 group-title="🎬 Кино — Loganettv" tvg-id="sony-turbo" audio-track="rus", .Black
+http://85.117.61.84/black/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — Loganettv" tvg-id="sony-tv" audio-track="rus", .Red
+http://176.100.46.245:90/red/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — Loganettv" tvg-id="sony-scifi" audio-track="rus", .Sci-Fi
+http://flussonic.mkpnet.ru/tv-e80cc885d4ae14d1/video.m3u8
+#EXTINF:-1 group-title="🎬 Кино — Loganettv" audio-track="rus", Amedia 1
+http://s7.merlive.am/Amedia1/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — Loganettv" audio-track="rus", Amedia 2
+http://flussonic.mkpnet.ru/tv-cad19a32f4a82824/video.m3u8
+#EXTINF:-1 group-title="🎬 Кино — Loganettv" audio-track="rus", Amedia Hit
+http://85.117.61.97:8000/play/a015/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — Loganettv" audio-track="rus", Amedia Hit HD
+http://flussonic.mkpnet.ru/tv-8f04998179283ee5/video.m3u8
+#EXTINF:-1 group-title="🎬 Кино — Loganettv" audio-track="rus", Amedia Premium
+https://fs.uplink.kz/amedia_premium_hd/mono.m3u8?token=onlinetv2
+#EXTINF:-1 group-title="🎬 Кино — Loganettv" audio-track="rus", Amedia Premium HD
+https://fs.uplink.kz/amedia_premium_hd/mono.m3u8?token=onlinetv
+#EXTINF:-1 group-title="🎬 Кино — Loganettv" audio-track="rus", Bollywood
+https://xykt-fix.github.io/cinerama_edge01/hls/BOLLYWOOD_RU/Movie009.m3u8
+#EXTINF:-1 group-title="🎬 Кино — Loganettv" audio-track="rus", Bollywood HD
+http://s7.merlive.am/Bollywood/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — Loganettv" audio-track="rus", Cinema
+http://85.117.61.97:8000/play/a01a/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — Loganettv" audio-track="rus", Cinema HD
+http://195.64.140.147:10055/55
+#EXTINF:-1 group-title="🎬 Кино — Loganettv" audio-track="rus", Epic Drama
+http://195.189.60.253/118/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — Loganettv" audio-track="rus", Plan_B HD
+http://195.64.140.147:10082/82
+#EXTINF:-1 group-title="🎬 Кино — Loganettv" tvg-logo="https://i.ibb.co/mrBfHb29/image.png", Revolyo Mnemo
+https://132544.edgevideo.ru/streams/132544_975515/1325441080/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — Loganettv" audio-track="rus", Shot TV
+http://31.210.208.171:8080/shottv/index.m3u8?token=+W2MSER
+#EXTINF:-1 group-title="🎬 Кино — Loganettv" audio-track="rus", Start Air
+https://fs.uplink.kz/start_air/mono.m3u8?token=onlinetv
+#EXTINF:-1 group-title="🎬 Кино — Loganettv" audio-track="rus", Start Air HD
+http://195.64.140.147:10063/63
+#EXTINF:-1 group-title="🎬 Кино — Loganettv" audio-track="rus", viju TV1000
+http://217.11.177.56/streams/media/tv1000_720x576/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — Loganettv" audio-track="rus", viju TV1000 action
+http://fs.uplink.kz/viju_tv1000_action/tracks-v1a1/mono.ts.m3u8?token=onlinetv
+#EXTINF:-1 group-title="🎬 Кино — Loganettv" audio-track="rus", viju TV1000 русское
+http://195.64.140.147:10069/69
+#EXTINF:-1 group-title="🎬 Кино — Loganettv" audio-track="rus", viju+ Comedy
+https://stream2.somon.tv/vipcomedy/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — Loganettv" audio-track="rus", viju+ Comedy HD
+http://flussonic.mkpnet.ru/tv-c385ec3bab3a3605/video.m3u8
+#EXTINF:-1 group-title="🎬 Кино — Loganettv" audio-track="rus", viju+ Megahit
+http://185.46.16.239:8000/VIP_Megahit
+#EXTINF:-1 group-title="🎬 Кино — Loganettv" audio-track="rus", viju+ Megahit HD
+http://flussonic.mkpnet.ru/tv-3d1cedf99303d057/video.m3u8
+#EXTINF:-1 group-title="🎬 Кино — Loganettv" audio-track="rus", viju+ Premiere
+http://185.46.16.239:8000/VIP_Premiere
+#EXTINF:-1 group-title="🎬 Кино — Loganettv" audio-track="rus", viju+ Premiere HD
+http://flussonic.mkpnet.ru/tv-e107d21a90cb808f/video.m3u8
+#EXTINF:-1 group-title="🎬 Кино — Loganettv" audio-track="rus", viju+ Serial
+http://s7.merlive.am/vipserial/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — Loganettv" tvg-id="domkino" audio-track="rus", Дом кино
+https://fs.uplink.kz/dom_kino/mono.m3u8?token=onlinetv2
+#EXTINF:-1 group-title="🎬 Кино — Loganettv" tvg-id="domkino-premium" audio-track="rus", Дом кино Премиум
+http://fs.uplink.kz/dom_kino_premium/tracks-v1a1/mono.ts.m3u8?token=onlinetv
+#EXTINF:-1 group-title="🎬 Кино — Loganettv" tvg-id="dorama" audio-track="rus", Дорама
+http://109.248.236.51/dorama/video.m3u8
+#EXTINF:-1 group-title="🎬 Кино — Loganettv" tvg-id="evrokino" audio-track="rus", Еврокино
+http://178.134.1.158:8081/eurokino/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — Loganettv" tvg-id="evrokino" audio-track="rus", Еврокино HD
+http://85.117.61.97:8000/play/a017/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — Loganettv" tvg-id="illuzion-plus" audio-track="rus", Иллюзион+
+http://195.64.140.147:10090/90
+#EXTINF:-1 group-title="🎬 Кино — Loganettv" tvg-id="indiyskoe-kino" audio-track="rus", Индийское кино
+http://188.113.190.12/329/mono.m3u8
+#EXTINF:-1 group-title="🎬 Кино — Loganettv" tvg-id="kineko" audio-track="rus", Кинеко
+http://s7.merlive.am/kineko/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — Loganettv" tvg-id="kineko" audio-track="rus", Кинеко HD
+http://31.210.208.171:8080/kineko/index.m3u8?token=+W2MSER
+#EXTINF:-1 group-title="🎬 Кино — Loganettv" tvg-id="kino-tv" audio-track="rus", Кино ТВ
+http://31.210.208.171:8080/kinotv/index.m3u8?token=+W2MSER
+#EXTINF:-1 group-title="🎬 Кино — Loganettv" tvg-id="kino-tv" audio-track="rus", Кино ТВ HD
+http://176.118.197.101/KinoTvHD/playlist.m3u8
+#EXTINF:-1 group-title="🎬 Кино — Loganettv" audio-track="rus", КиноМеню HD
+http://stitch.teletarget.ru/vintera/kinomenu/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — Loganettv" tvg-id="kinosezon" audio-track="rus", КиноСезон HD
+http://stitch.teletarget.ru/vintera/movieseason/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — Loganettv" tvg-id="kinokomedia" audio-track="rus", Кинокомедия
+https://flussonic.mkpnet.ru/tv-937f4570528e773b/video.m3u8
+#EXTINF:-1 group-title="🎬 Кино — Loganettv" tvg-id="kinosat" audio-track="rus", Киноман
+http://185.121.1.163:8083/Kinoman/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — Loganettv" tvg-id="kinosat" audio-track="rus", Киноман HD
+http://s7.merlive.am/Kinoman/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — Loganettv" tvg-id="kinomiks" audio-track="rus", Киномикс
+http://176.118.197.101/Kinomix/mono.m3u8
+#EXTINF:-1 group-title="🎬 Кино — Loganettv" tvg-id="kinopokaz" audio-track="rus", Кинопоказ
+http://176.118.197.101/Kinopokaz/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — Loganettv" tvg-id="kinopremiera-hd" audio-track="rus", Кинопремьера
+https://fs.uplink.kz/kinopremiera_hd/mono.m3u8?token=onlinetv2
+#EXTINF:-1 group-title="🎬 Кино — Loganettv" tvg-id="kinopremiera-hd" audio-track="rus", Кинопремьера HD
+http://185.121.1.163:8083/Kinopremyera/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — Loganettv" tvg-id="kinosvidanie" audio-track="rus", Киносвидание
+http://s7.merlive.am/Kinosvidanie/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — Loganettv" tvg-id="kinosemiya" audio-track="rus", Киносемья
+https://flussonic.mkpnet.ru/tv-6ce856c1beb9ee89/video.m3u8
+#EXTINF:-1 group-title="🎬 Кино — Loganettv" tvg-id="kinosemiya" audio-track="rus", Киносемья HD
+http://185.121.1.163:8083/Kinosemya/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — Loganettv" tvg-id="kinoseria" audio-track="rus", Киносерия HD
+http://176.118.197.101/Kinoseria/mono.m3u8
+#EXTINF:-1 group-title="🎬 Кино — Loganettv" tvg-id="kinouzhas" audio-track="rus", Киноужас HD
+http://s7.merlive.am/Kinoujas/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — Loganettv" tvg-id="kinoxit" audio-track="rus", Кинохит
+https://flussonic.mkpnet.ru/tv-513b9c22f4277475/video.m3u8
+#EXTINF:-1 group-title="🎬 Кино — Loganettv" tvg-id="kinoxit" audio-track="rus", Кинохит HD
+http://195.64.140.147:10046/46
+#EXTINF:-1 group-title="🎬 Кино — Loganettv" tvg-id="klassika-kino" audio-track="rus", Классика кино
+http://stitch.teletarget.ru/vintera/movieclassic/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — Loganettv" tvg-id="russkaya-komedia" audio-track="rus", Комедия
+http://176.118.197.101/Komediya/mono.m3u8
+#EXTINF:-1 group-title="🎬 Кино — Loganettv" audio-track="rus", Любимое кино
+http://195.64.140.147:10091/91
+#EXTINF:-1 group-title="🎬 Кино — Loganettv" audio-track="rus", Любимое кино HD
+http://s7.merlive.am/lubimoekino/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — Loganettv" audio-track="rus", Мир сериала
+http://85.117.61.84/mirseriala/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — Loganettv" audio-track="rus", Мосфильм. Золотая коллекция
+http://185.121.1.163:8083/Mosfilm/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — Loganettv" audio-track="rus", Мужское кино
+http://185.121.1.163:8083/MuzhskoeKino/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — Loganettv" audio-track="rus", НСТ
+http://85.117.61.97:8000/play/a019/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — Loganettv" audio-track="rus", НТВ-Хит HD
+http://195.64.140.147:10074/74
+#EXTINF:-1 group-title="🎬 Кино — Loganettv" audio-track="rus", Наше новое кино
+http://185.46.16.239:8000/Nickelodeon
+#EXTINF:-1 group-title="🎬 Кино — Loganettv" audio-track="rus", Ретро
+http://176.118.197.101/Retro/mono.m3u8
+#EXTINF:-1 group-title="🎬 Кино — Loganettv" audio-track="rus", Родное кино
+http://31.210.208.171:8080/rodnoe_kino/index.m3u8?token=+W2MSER
+#EXTINF:-1 group-title="🎬 Кино — Loganettv" audio-track="rus", Русский бестселлер
+http://195.64.140.147:10075/75
+#EXTINF:-1 group-title="🎬 Кино — Loganettv" audio-track="rus", Русский детектив
+https://flussonic.mkpnet.ru/tv-2997fed720614567/video.m3u8
+#EXTINF:-1 group-title="🎬 Кино — Loganettv" audio-track="rus", Русский иллюзион
+http://185.46.16.239:8000/Russkiy_Illyuzion
+#EXTINF:-1 group-title="🎬 Кино — Loganettv" audio-track="rus", Русский иллюзион HD
+http://195.64.140.147:10093/93
+#EXTINF:-1 group-title="🎬 Кино — Loganettv" audio-track="rus", Русский роман
+http://31.210.208.171:8080/russian_roman/index.m3u8?token=+W2MSER
+#EXTINF:-1 group-title="🎬 Кино — Loganettv" audio-track="rus", Сапфир
+http://195.64.140.147:10056/56
+#EXTINF:-1 group-title="🎬 Кино — Loganettv" audio-track="rus", Сапфир HD
+http://46.53.200.153:7777/play/Sapfir_HD/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — Loganettv", Сити Эдем — КиноАРТ
+https://cityeden.catcast.tv/content/38398/index.m3u8?password=loganet
+#EXTINF:-1 group-title="🎬 Кино — Loganettv", Сити Эдем — КиноАзия
+https://cityeden.catcast.tv/content/34393/index.m3u8?password=loganet
+#EXTINF:-1 group-title="🎬 Кино — Loganettv", Сити Эдем — КиноДетектив
+https://cityeden.catcast.tv/content/41327/index.m3u8?password=loganet
+#EXTINF:-1 group-title="🎬 Кино — Loganettv", Сити Эдем — КиноДок
+https://cityeden.catcast.tv/content/38354/index.m3u8?password=loganet
+#EXTINF:-1 group-title="🎬 Кино — Loganettv", Сити Эдем — КиноДрама
+https://cityeden.catcast.tv/content/45269/index.m3u8?password=loganet
+#EXTINF:-1 group-title="🎬 Кино — Loganettv", Сити Эдем — КиноКлассика
+https://cityeden.catcast.tv/content/34185/index.m3u8?password=loganet
+#EXTINF:-1 group-title="🎬 Кино — Loganettv", Сити Эдем — КиноКомедия
+https://cityeden.catcast.tv/content/41331/index.m3u8?password=loganet
+#EXTINF:-1 group-title="🎬 Кино — Loganettv", Сити Эдем — КиноМистика
+https://cityeden.catcast.tv/content/40783/index.m3u8?password=loganet
+#EXTINF:-1 group-title="🎬 Кино — Loganettv", Сити Эдем — КиноСемья
+https://cityeden.catcast.tv/content/38128/index.m3u8?password=loganet
+#EXTINF:-1 group-title="🎬 Кино — Loganettv", Сити Эдем — КиноФантастика
+https://cityeden.catcast.tv/content/45268/index.m3u8?password=loganet
+#EXTINF:-1 group-title="🎬 Кино — Loganettv", Сити Эдем — КиноЭкшен
+https://cityeden.catcast.tv/content/41333/index.m3u8?password=loganet
+#EXTINF:-1 group-title="🎬 Кино — Loganettv", Сити Эдем — ТелеНовелла
+https://cityeden.catcast.tv/content/46209/index.m3u8?password=loganet
+#EXTINF:-1 group-title="🎬 Кино — Loganettv", Сити Эдем — Христианский
+https://cityeden.catcast.tv/content/34246/index.m3u8?password=loganet
+#EXTINF:-1 group-title="🎬 Кино — Loganettv" audio-track="rus", Советское кино
+http://stitch.teletarget.ru/vintera/sovietmovie/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — Loganettv" audio-track="rus", ТВ21
+http://178.134.1.158:8081/TVXXI/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — Loganettv" tvg-id="zee-tv" audio-track="rus", Индия
+https://fs.uplink.kz/india/mono.m3u8?token=onlinetv2
+#EXTINF:-1 group-title="🎬 Кино — Loganettv" audio-track="rus", Наш кинопоказ HD
+http://46.53.200.153:7777/play/SRT_Nash_kinopokaz/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — Loganettv" audio-track="rus", DetectiveJam HD
+http://88.218.242.237:8001/DetectiveJam_HD
+#EXTINF:-1 group-title="🎬 Кино — Loganettv" audio-track="rus", Romance
+http://91.205.196.7:8000/play/a03j
+#EXTINF:-1 group-title="🎬 Кино — Loganettv" audio-track="rus", Scream HD
+http://88.218.242.237:8001/Scream_HD
+#EXTINF:-1 group-title="🎬 Кино — Loganettv" audio-track="rus", Star Cinema
+http://s7.merlive.am/starsinema/index.m3u8
+#EXTINF:-1 group-title="🎬 Кино — Loganettv" audio-track="rus", viju TV1000 новелла
+http://46.53.200.153:7777/play/VIJU_TV_1000_novella/index.m3u8
