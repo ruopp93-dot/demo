@@ -29,6 +29,18 @@ SOURCES = [
     ("cinema_freetv", [
         "https://raw.githubusercontent.com/boxer180/RUSSIA_TV/main/IPTV.m3u",
     ], "🎬 Кино — другие источники"),
+    ("cinema_extra_iptvru", [
+        "https://raw.githubusercontent.com/iptvru/iptv/main/ru%28ver48.0%29.m3u",
+    ], "🎬 Кино — IPTVru"),
+    ("cinema_extra_maxim", [
+        "https://raw.githubusercontent.com/MaximKiselev/iptv/main/playlist.m3u",
+    ], "🎬 Кино — MaximKiselev"),
+    ("cinema_extra_boxer", [
+        "https://raw.githubusercontent.com/boxer180/RUSSIA_TV/main/IPTV.m3u",
+    ], "🎬 Кино — RUSSIA_TV"),
+    ("cinema_extra_loganet", [
+        "https://raw.githubusercontent.com/loganettv/playlists/main/mega.m3u",
+    ], "🎬 Кино — Loganettv"),
     ("russian", [
         "https://raw.githubusercontent.com/LsMacox/iptv/main/playlist-working.m3u",
     ], "Русскоязычные"),
@@ -199,6 +211,13 @@ def main() -> None:
                 if channel_name not in CINEMA_FREETV_NAMES or channel_name in film_names_seen:
                     continue
                 film_names_seen.add(channel_name)
+                lines[0] = re.sub(r'group-title="[^"]+"',
+                                  'group-title="' + group + '"', lines[0])
+            if name.startswith("cinema_extra_"):
+                original_group = (re.search(r'group-title="([^"]+)"', lines[0]) or [None, ""])[1]
+                expected_group = "Фильмовые" if name == "cinema_extra_iptvru" else "Кино"
+                if original_group != expected_group:
+                    continue
                 lines[0] = re.sub(r'group-title="[^"]+"',
                                   'group-title="' + group + '"', lines[0])
             if url in seen:
