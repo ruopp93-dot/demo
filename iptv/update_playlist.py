@@ -1,0 +1,103 @@
+#!/usr/bin/env python3
+"""Refresh one standalone IPTV M3U from three upstream playlists.
+
+Requires only Python 3 standard library. Cached snapshots keep the last
+successfully fetched version of each source if it is temporarily offline.
+"""
+from __future__ import annotations
+
+import re
+import sys
+from pathlib import Path
+from urllib.request import Request, urlopen
+from urllib.error import HTTPError, URLError
+
+ROOT = Path(__file__).resolve().parent
+CACHE = ROOT / "cache"
+OUTPUT = ROOT / "combined.m3u"
+
+SOURCES = [
+    ("adult", [
+        "https://raw.githubusercontent.com/zwrt/IPTV/Files/Adult.m3u",
+    ], "18+"),
+    ("russian", [
+        "https://raw.githubusercontent.com/LsMacox/iptv/main/playlist-working.m3u",
+    ], "Русскоязычные"),
+    ("reserve", [
+        "https://raw.githubusercontent.com/smolnp/IPTVru/gh-pages/IPTVstable.m3u8",
+        "https://smolnp.github.io/IPTVru/IPTVstable.m3u8",
+    ], "Российские (резерв)"),
+]
+
+
+def count_channels(raw: str) -> int:
+    return sum(1 for line in raw.splitlines() if line.startswith("#EXTINF:"))
+
+
+def load(urls: list[str], name: str) -> str:
+    cache_file = CACHE / (name + ".m3u")
+    for url in urls:
+        try:
+            req = Request(url, headers={"User-Agent": "Mozilla/5.0 IPTV-Playlist-Merger"})
+            with urlopen(req, timeout=30) as response:
+                raw = response.read(8_000_000).decode("utf-8-sig", errors="replace")
+            if not raw.lstrip().startswith("#EXTM3U") or count_channels(raw) < 3:
+                raise ValueError("invalid or empty M3U")
+            cache_file.write_text(raw.replace("\r\n", "\n"), encoding="utf-8")
+            print(f"{name}: loaded {count_channels(raw)} entries from {url}")
+            return raw
+        except (HTTPError, URLError, TimeoutError, ValueError, OSError) as exc:
+            print(f"{name}: source unavailable ({url}): {exc}", file=sys.stderr)
+    if cache_file.exists():
+        raw = cache_file.read_text(encoding="utf-8-sig")
+        if raw.startswith("#EXTM3U") and count_channels(raw) > 0:
+            print(f"{name}: using last cached snapshot ({count_channels(raw)} entries)")
+            return raw
+    print(f"{name}: no usable playlist yet", file=sys.stderr)
+    return ""
+
+
+def entries(raw: str, default_group: str):
+    info = None
+    extras = []
+    for line in raw.splitlines():
+        line = line.strip()
+        if line.startswith("#EXTINF:"):
+            info, extras = line, []
+        elif info and line.startswith("#"):
+            if line.startswith(("#EXTVLCOPT:", "#KODIPROP:", "#EXTGRP:", "#EXTHTTP:")):
+                extras.append(line)
+        elif info and line.startswith(("https://", "http://")):
+            if not re.search(r'group-title="[^"]+"', info):
+                prefix, sep, title = info.partition(",")
+                if sep:
+                    info = prefix + ' group-title="' + default_group + '",' + title
+            elif default_group == "18+":
+                info = re.sub(r'group-title="[^"]+"', 'group-title="18+"', info)
+            yield [info, *extras, line], line
+            info, extras = None, []
+
+
+def main() -> None:
+    CACHE.mkdir(parents=True, exist_ok=True)
+    result = ['#EXTM3U url-tvg="https://iptvx.one/EPG" x-tvg-url="https://iptvx.one/EPG"']
+    seen = set()
+    counts = {}
+    for name, urls, group in SOURCES:
+        raw = load(urls, name)
+        count = 0
+        for lines, url in entries(raw, group):
+            if url in seen:
+                continue
+            seen.add(url)
+            result.extend(lines)
+            count += 1
+        counts[name] = count
+    if not seen:
+        raise SystemExit("No playlist sources available: refusing to overwrite output")
+    OUTPUT.write_text("\n".join(result) + "\n", encoding="utf-8")
+    print(f"Wrote {OUTPUT}: {len(seen)} streams from {counts}")
+
+
+if __name__ == "__main__":
+    main()
