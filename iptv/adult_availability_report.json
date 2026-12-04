@@ -1,10 +1,10 @@
 {
-  "checked_at_utc": "2026-12-02T20:04:45.689525+00:00",
-  "previous_18plus": 39,
-  "candidates": 35,
-  "added": 9,
-  "excluded_unavailable": 26,
-  "total_18plus": 48,
+  "checked_at_utc": "2026-12-04T01:17:15.092069+00:00",
+  "previous_18plus": 48,
+  "candidates": 26,
+  "added": 2,
+  "excluded_unavailable": 24,
+  "total_18plus": 50,
   "source_stats": {
     "zwrt": {
       "candidates": 0
@@ -13,10 +13,10 @@
       "candidates": 0
     },
     "Loganettv": {
-      "candidates": 13
+      "candidates": 5
     },
     "Frankjin": {
-      "candidates": 17
+      "candidates": 16
     },
     "AtsushiVOD": {
       "candidates": 5
@@ -24,70 +24,22 @@
   },
   "checks": [
     {
-      "name": " Adult IPTV Big Tits",
-      "source": "Loganettv",
-      "ok": true,
-      "reason": "HLS manifest"
-    },
-    {
-      "name": " Adult IPTV Cuckold",
-      "source": "Loganettv",
-      "ok": true,
-      "reason": "HLS manifest"
-    },
-    {
-      "name": " Adult IPTV Hardcore",
-      "source": "Loganettv",
-      "ok": true,
-      "reason": "HLS manifest"
-    },
-    {
-      "name": " Barely Legal",
-      "source": "Loganettv",
-      "ok": true,
-      "reason": "HLS manifest"
-    },
-    {
-      "name": " Blue Hustler",
-      "source": "Loganettv",
-      "ok": true,
-      "reason": "HLS manifest"
-    },
-    {
-      "name": " Brazzers TV Europe",
-      "source": "Loganettv",
-      "ok": true,
-      "reason": "HLS manifest"
-    },
-    {
-      "name": " Brazzers TV Europe HD",
-      "source": "Loganettv",
-      "ok": true,
-      "reason": "HLS manifest"
-    },
-    {
       "name": " Erox",
       "source": "Loganettv",
       "ok": false,
       "reason": "No recognized video/HLS response: application/octet-stream"
     },
     {
-      "name": " Porn Classic",
-      "source": "Loganettv",
-      "ok": true,
-      "reason": "HLS manifest"
-    },
-    {
       "name": " Hustler TV",
       "source": "Loganettv",
-      "ok": false,
-      "reason": "URLError: <urlopen error timed out>"
+      "ok": true,
+      "reason": "MPEG-TS"
     },
     {
       "name": " Private",
       "source": "Loganettv",
-      "ok": false,
-      "reason": "URLError: <urlopen error timed out>"
+      "ok": true,
+      "reason": "MPEG-TS"
     },
     {
       "name": " Playboy TV",
@@ -190,12 +142,6 @@
       "source": "Frankjin",
       "ok": false,
       "reason": "HTTPError: HTTP Error 404: Not Found"
-    },
-    {
-      "name": "Miami TV",
-      "source": "Frankjin",
-      "ok": true,
-      "reason": "HLS manifest"
     },
     {
       "name": "VISIT-X",
