@@ -1,9 +1,9 @@
 {
-  "checked_at_utc": "2026-12-04T01:17:15.092069+00:00",
-  "previous_18plus": 48,
-  "candidates": 26,
-  "added": 2,
-  "excluded_unavailable": 24,
+  "checked_at_utc": "2026-12-04T15:10:37.124664+00:00",
+  "previous_18plus": 50,
+  "candidates": 19,
+  "added": 0,
+  "excluded_unavailable": 19,
   "total_18plus": 50,
   "source_stats": {
     "zwrt": {
@@ -13,13 +13,13 @@
       "candidates": 0
     },
     "Loganettv": {
-      "candidates": 5
+      "candidates": 3
     },
     "Frankjin": {
       "candidates": 16
     },
     "AtsushiVOD": {
-      "candidates": 5
+      "candidates": 0
     }
   },
   "checks": [
@@ -28,18 +28,6 @@
       "source": "Loganettv",
       "ok": false,
       "reason": "No recognized video/HLS response: application/octet-stream"
-    },
-    {
-      "name": " Hustler TV",
-      "source": "Loganettv",
-      "ok": true,
-      "reason": "MPEG-TS"
-    },
-    {
-      "name": " Private",
-      "source": "Loganettv",
-      "ok": true,
-      "reason": "MPEG-TS"
     },
     {
       "name": " Playboy TV",
@@ -148,36 +136,6 @@
       "source": "Frankjin",
       "ok": false,
       "reason": "HTTPError: HTTP Error 404: Not Found"
-    },
-    {
-      "name": "START-575",
-      "source": "AtsushiVOD",
-      "ok": false,
-      "reason": "URLError: <urlopen error [Errno -2] Name or service not known>"
-    },
-    {
-      "name": "START-578",
-      "source": "AtsushiVOD",
-      "ok": false,
-      "reason": "URLError: <urlopen error [Errno -2] Name or service not known>"
-    },
-    {
-      "name": "START-576",
-      "source": "AtsushiVOD",
-      "ok": false,
-      "reason": "URLError: <urlopen error [Errno -2] Name or service not known>"
-    },
-    {
-      "name": "START-563",
-      "source": "AtsushiVOD",
-      "ok": false,
-      "reason": "URLError: <urlopen error [Errno -2] Name or service not known>"
-    },
-    {
-      "name": "START-566",
-      "source": "AtsushiVOD",
-      "ok": false,
-      "reason": "URLError: <urlopen error [Errno -2] Name or service not known>"
     }
   ]
 }
