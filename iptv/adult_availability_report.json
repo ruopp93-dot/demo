@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-14T14:37:55.172119+00:00",
+  "checked_at_utc": "2026-12-15T14:15:44.517644+00:00",
   "previous_18plus": 50,
   "candidates": 19,
   "added": 0,
@@ -27,7 +27,7 @@
       "name": " Erox",
       "source": "Loganettv",
       "ok": false,
-      "reason": "TimeoutError: timed out"
+      "reason": "No recognized video/HLS response: application/octet-stream"
     },
     {
       "name": " Playboy TV",
