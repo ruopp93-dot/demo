@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-19T05:31:15.856363+00:00",
+  "checked_at_utc": "2026-12-19T12:37:33.045296+00:00",
   "previous_18plus": 50,
   "candidates": 19,
   "added": 0,
@@ -27,13 +27,13 @@
       "name": " Erox",
       "source": "Loganettv",
       "ok": false,
-      "reason": "No recognized video/HLS response: application/octet-stream"
+      "reason": "URLError: <urlopen error timed out>"
     },
     {
       "name": " Playboy TV",
       "source": "Loganettv",
       "ok": false,
-      "reason": "No recognized video/HLS response: application/octet-stream"
+      "reason": "URLError: <urlopen error timed out>"
     },
     {
       "name": " PassionXXX",
