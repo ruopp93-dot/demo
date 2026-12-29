@@ -1,9 +1,9 @@
 {
-  "checked_at_utc": "2026-12-29T07:30:24.550789+00:00",
+  "checked_at_utc": "2026-12-29T20:15:19.649140+00:00",
   "previous_18plus": 50,
-  "candidates": 19,
+  "candidates": 17,
   "added": 0,
-  "excluded_unavailable": 19,
+  "excluded_unavailable": 17,
   "total_18plus": 50,
   "source_stats": {
     "zwrt": {
@@ -13,7 +13,7 @@
       "candidates": 0
     },
     "Loganettv": {
-      "candidates": 3
+      "candidates": 1
     },
     "Frankjin": {
       "candidates": 16
@@ -23,18 +23,6 @@
     }
   },
   "checks": [
-    {
-      "name": " Erox",
-      "source": "Loganettv",
-      "ok": false,
-      "reason": "URLError: <urlopen error timed out>"
-    },
-    {
-      "name": " Playboy TV",
-      "source": "Loganettv",
-      "ok": false,
-      "reason": "URLError: <urlopen error timed out>"
-    },
     {
       "name": " PassionXXX",
       "source": "Loganettv",
