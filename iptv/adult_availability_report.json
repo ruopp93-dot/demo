@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-31T20:02:15.988219+00:00",
+  "checked_at_utc": "2027-01-01T07:22:42.800317+00:00",
   "previous_18plus": 50,
   "candidates": 17,
   "added": 0,
@@ -123,7 +123,7 @@
       "name": "VISIT-X",
       "source": "Frankjin",
       "ok": false,
-      "reason": "HTTPError: HTTP Error 404: Not Found"
+      "reason": "URLError: <urlopen error timed out>"
     }
   ]
 }
